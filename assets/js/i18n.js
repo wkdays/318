@@ -1,6 +1,12 @@
 (() => {
   const translations = {
     "新都桥旅行 | 高原秘境自驾旅行指南": "Xinduqiao Travel | Scenic Plateau Road Trip Guide",
+    "新都桥旅行 | 高原秘境静态旅行指南": "Xinduqiao Travel | Scenic Plateau Travel Guide",
+    "一站式了解新都桥景点、美食、住宿、交通及定制服务，支持在线预订。": "Everything about Xinduqiao in one page: sights, food, boutique stays, transport and tailor-made services.",
+    "静态页面呈现新都桥旅行资讯：风景、美食、住宿、交通与预订服务。": "A static guide to Xinduqiao: scenery, food, stays, transport and booking.",
+    "© 2023-2026 新都桥旅行. 保留所有权利。": "© 2023-2026 Xinduqiao Travel. All rights reserved.",
+    "新都桥旅行主页": "Xinduqiao Travel home",
+    "新都桥旅游, 新都桥住宿, 新都桥攻略, 川藏线旅游, 318国道, 新都桥摄影, 新都桥美食, 新都桥酒店, 甘孜旅游, 康定旅游, 藏式民宿, 高原旅行, 新都桥天气, 新都桥交通": "Xinduqiao, Xinduqiao hotel, Xinduqiao travel guide, western Sichuan, National Highway 318, Sichuan-Tibet route, Mount Gongga, Tagong grassland, Kangding, Garze, Tibetan guesthouse, plateau travel",
     "新都桥旅行网：探索川藏线最美风景、藏式美食、精品民宿与交通攻略，在线预订安心旅程。": "Explore Xinduqiao's landscapes, Tibetan cuisine, boutique stays and travel routes along National Highway 318.",
     "关于我们 - 新都桥旅行": "About Us - Xinduqiao Travel",
     "页面未找到 - 新都桥旅行": "Page Not Found - Xinduqiao Travel",
@@ -240,6 +246,8 @@
     "← 返回主页": "← Back to Home",
     "返回主页": "Back to home",
     "这片高原上还没有这条路 不如回主页看看？": "This road has not yet been found on the plateau. Shall we return home?",
+    "这片高原上还没有这条路": "This road has not yet been found on the plateau.",
+    "不如回主页看看？": "Shall we go back home?",
     "返回首页": "Back to Home",
     "微风": "Breeze",
     "轻风": "Light breeze",
@@ -333,7 +341,8 @@
 
   Object.assign(translations, routeTranslations, routeLocationTranslations);
   const reverse = Object.fromEntries(Object.entries(translations).map(([zh, en]) => [en, zh]));
-  let language = localStorage.getItem("language") || (navigator.language.startsWith("zh") ? "zh" : "en");
+  // /en/ 静态页把 lang 写死成 en，用它锁语言；其余页面保持浏览器语言自动判断
+  let language = document.documentElement.lang === "en" ? "en" : (localStorage.getItem("language") || (navigator.language.startsWith("zh") ? "zh" : "en"));
 
   function translated(value, dictionary) {
     const trimmed = value.trim().replace(/\s+/g, " ");
