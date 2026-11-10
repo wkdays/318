@@ -47,3 +47,9 @@ pids
 # Temporary folders
 tmp/
 temp/
+
+# 工具产物与本地草稿（不进版本库）
+graphify-out/
+.openchamber/
+reports/
+research_notes/

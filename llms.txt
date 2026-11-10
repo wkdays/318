@@ -1,4 +1,4 @@
-# 新都桥旅行 (Xinduqiao Travel) — 318.maierjia.com
+# 新都桥旅行 (Xinduqiao Travel) — 318.yongli.wang
 > 川藏线318国道旅行指南 · 高原秘境自驾旅行
 
 ## 核心业务 — 两家实体店
@@ -8,9 +8,13 @@
 
 - **电话**：+86 0836 282 5333 / +86 177 3896 4860 / +86 183 8367 1221
 - **地址**：甘孜州康定市新都桥镇摄影天堂小镇4号地11幢
-- **客房**：100间（双床/大床/家庭房/观景房）
+- **客房**：36间（双床/大床/家庭房/观景房）
 - **开业**：2023年
-- **携程预订**：酒店ID 112266802
+- **携程预订**：酒店ID 112266802（https://hotels.ctrip.com/hotels/detail/?cityEnName=Kangding&cityId=4130&hotelId=112266802）
+- **英文预订（Trip.com）**：https://www.trip.com/hotels/detail/?hotelId=112266802&locale=en-XX&curr=USD
+- **邮箱**：249795991@qq.com
+- **WhatsApp**：+86 186 8380 6636
+- **地图坐标**：30.0643°N, 101.4997°E
 - **景观**：贡嘎雪山、湖景草甸
 - **详情**：[llms-full.txt](/llms-full.txt)
 
