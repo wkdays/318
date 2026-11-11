@@ -44,6 +44,43 @@
   stroke: none;
 }
 
+/* 呼吸光圈：提示还有人在，点我 */
+.chat__launcher::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  z-index: -1;
+  border-radius: 50%;
+  background: rgba(200, 99, 58, 0.5);
+  animation: chat-pulse 2.6s cubic-bezier(0.35, 0, 0.25, 1) infinite;
+  pointer-events: none;
+}
+
+@keyframes chat-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  70%,
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+/* 面板打开后不再呼吸，免得抢注意力 */
+.chat:has(.chat__panel[data-open="true"]) .chat__launcher::before {
+  animation: none;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chat__launcher::before {
+    animation: none;
+    opacity: 0;
+  }
+}
+
 /* 在线小绿点 */
 .chat__launcher::after {
   content: "";
