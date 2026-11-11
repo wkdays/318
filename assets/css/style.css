@@ -1630,6 +1630,35 @@ a:focus-visible {
   word-break: break-all;
 }
 
+.channel--wechat {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.channel__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.channel__qr {
+  flex: 0 0 auto;
+  width: 88px;
+  height: 88px;
+  border-radius: 6px;
+  background: var(--color-paper);
+  object-fit: contain;
+}
+
 .channel__hint {
   font-size: 0.75rem;
   color: var(--color-muted);

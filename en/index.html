@@ -63,7 +63,7 @@
         href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap"
       />
     </noscript>
-    <link rel="stylesheet" href="/assets/css/style.css?v=4" />
+    <link rel="stylesheet" href="/assets/css/style.css?v=5" />
     <link rel="stylesheet" href="/assets/css/chat.css?v=1" />
     <link rel="icon" type="image/svg+xml" href="/assets/images/logo.svg" />
     <link rel="apple-touch-icon" href="/assets/images/logo.svg" />
@@ -1217,11 +1217,14 @@
                 <span class="channel__label">Zalo</span>
                 <span class="channel__value">+84 384 331 417</span>
               </a>
-              <button class="channel channel--copy" type="button" data-copy="un_mattina" data-umami-event="click-wechat">
-                <span class="channel__label">WeChat</span>
-                <span class="channel__value">un_mattina</span>
-                <span class="channel__hint">Tap to copy WeChat ID</span>
-              </button>
+              <div class="channel channel--wechat">
+                <button class="channel__copy" type="button" data-copy="un_mattina" data-umami-event="click-wechat">
+                  <span class="channel__label">WeChat</span>
+                  <span class="channel__value">un_mattina</span>
+                  <span class="channel__hint">Tap to copy WeChat ID</span>
+                </button>
+                <img class="channel__qr" src="/assets/images/wechat-qr.png" alt="微信二维码 un_mattina" width="88" height="88" loading="lazy" onerror="this.remove()" />
+              </div>
               <a class="channel" href="mailto:249795991@qq.com" data-umami-event="click-email">
                 <span class="channel__label">Email</span>
                 <span class="channel__value">249795991@qq.com</span>
