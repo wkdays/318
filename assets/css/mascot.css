@@ -1,0 +1,174 @@
+/* 左下角藏獒小狗：坐着/卧着/站起/跑两步，鼠标碰到会叫
+ * 纯 SVG + CSS，没有图片资源；叫声用 Web Audio 现场合成，不加载音频文件
+ */
+.mastiff {
+  position: fixed;
+  left: clamp(0.4rem, 1.5vw, 1rem);
+  bottom: 0.4rem;
+  z-index: 60;
+  width: clamp(88px, 10vw, 124px);
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mastiff__stage {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.mastiff__dog {
+  transform-origin: 50% 95%;
+  transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s;
+}
+
+.mastiff__legs {
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.25s;
+  transform-origin: 50% 20%;
+}
+
+.mastiff__tail {
+  transform-origin: 78% 30%;
+  animation: mastiff-wag 1.5s ease-in-out infinite;
+}
+
+.mastiff__head {
+  transform-origin: 80% 70%;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mastiff__eye {
+  animation: mastiff-blink 5.5s infinite;
+  transform-origin: center;
+}
+
+/* ---- 卧下 ---- */
+.mastiff[data-pose="lie"] .mastiff__dog {
+  transform: translateY(12px) scaleY(0.92);
+}
+.mastiff[data-pose="lie"] .mastiff__legs {
+  transform: scaleY(0.12) translateY(8px);
+  opacity: 0;
+}
+.mastiff[data-pose="lie"] .mastiff__head {
+  transform: translate(-3px, 6px) rotate(-3deg);
+}
+
+/* ---- 站立 ---- */
+.mastiff[data-pose="stand"] .mastiff__dog {
+  animation: mastiff-breathe 3.4s ease-in-out infinite;
+}
+
+/* ---- 跑两步：先往右，转身，再跑回来 ---- */
+.mastiff__runner {
+  transform-origin: 50% 100%;
+}
+
+.mastiff[data-pose="run"] .mastiff__runner {
+  animation: mastiff-run 2.8s cubic-bezier(0.45, 0, 0.35, 1);
+}
+
+.mastiff[data-pose="run"] .mastiff__dog {
+  animation: mastiff-bounce 0.32s ease-in-out infinite;
+}
+
+.mastiff[data-pose="run"] .mastiff__leg {
+  animation: mastiff-gallop 0.32s ease-in-out infinite alternate;
+  transform-origin: 50% 8%;
+}
+.mastiff[data-pose="run"] .mastiff__leg:nth-of-type(2) {
+  animation-delay: 0.16s;
+}
+.mastiff[data-pose="run"] .mastiff__leg:nth-of-type(3) {
+  animation-delay: 0.08s;
+}
+.mastiff[data-pose="run"] .mastiff__leg:nth-of-type(4) {
+  animation-delay: 0.24s;
+}
+
+/* ---- 被摸到：跳一下 ---- */
+.mastiff[data-bark="true"] .mastiff__dog {
+  animation: mastiff-hop 0.45s cubic-bezier(0.3, 0, 0.4, 1);
+}
+
+/* ---- 叫的时候冒个「汪」 ---- */
+.mastiff__bubble {
+  position: absolute;
+  left: 58%;
+  bottom: 62%;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: var(--color-paper);
+  color: var(--color-primary);
+  font: 600 0.75rem/1.2 var(--font-body);
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(4px) scale(0.9);
+  transition: opacity 0.18s, transform 0.18s;
+  pointer-events: none;
+}
+
+.mastiff__bubble[data-show="true"] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@keyframes mastiff-wag {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(10deg); }
+}
+
+@keyframes mastiff-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.1); }
+}
+
+@keyframes mastiff-breathe {
+  0%, 100% { transform: translateY(0) scaleY(1); }
+  50% { transform: translateY(-1.5px) scaleY(1.015); }
+}
+
+@keyframes mastiff-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+@keyframes mastiff-gallop {
+  from { transform: rotate(-16deg); }
+  to { transform: rotate(16deg); }
+}
+
+@keyframes mastiff-run {
+  0% { transform: translateX(0) scaleX(1); }
+  45% { transform: translateX(58%) scaleX(1); }
+  50% { transform: translateX(58%) scaleX(-1); }
+  95% { transform: translateX(0) scaleX(-1); }
+  100% { transform: translateX(0) scaleX(1); }
+}
+
+@keyframes mastiff-hop {
+  0%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-7px); }
+}
+
+@media (max-width: 560px) {
+  .mastiff {
+    width: 76px;
+    bottom: 0;
+  }
+}
+
+/* 尊重系统「减少动效」：只留静态姿势 */
+@media (prefers-reduced-motion: reduce) {
+  .mastiff__tail,
+  .mastiff__eye,
+  .mastiff[data-pose="stand"] .mastiff__dog,
+  .mastiff[data-pose="run"] .mastiff__dog,
+  .mastiff[data-pose="run"] .mastiff__leg,
+  .mastiff[data-pose="run"] .mastiff__runner,
+  .mastiff[data-bark="true"] .mastiff__dog {
+    animation: none;
+  }
+}
