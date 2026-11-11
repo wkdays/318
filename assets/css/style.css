@@ -1589,6 +1589,52 @@ a:focus-visible {
   align-items: start;
 }
 
+.channels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: calc(var(--space-unit) * 3);
+  margin: 1.5rem 0 0;
+}
+
+.channel {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color var(--transition-base), transform var(--transition-base);
+}
+
+.channel:hover,
+.channel:focus-visible {
+  border-color: var(--color-primary-soft);
+  transform: translateY(-1px);
+}
+
+.channel__label {
+  font: 600 0.75rem/1.4 var(--font-body);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+}
+
+.channel__value {
+  font: 600 0.95rem/1.4 var(--font-body);
+  word-break: break-all;
+}
+
+.channel__hint {
+  font-size: 0.75rem;
+  color: var(--color-muted);
+}
+
 .contact__info ul {
   margin: 1.5rem 0 0;
   padding-left: 1.2rem;

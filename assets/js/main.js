@@ -543,4 +543,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 初始化二维码功能
   initQRCode();
+
+  // 微信号一键复制（微信没有可点的链接，只能复制后去 App 里搜）
+  document.querySelectorAll('.channel--copy').forEach((button) => {
+    const hint = button.querySelector('.channel__hint');
+    if (!hint) return;
+    const original = hint.textContent;
+    button.addEventListener('click', async () => {
+      const value = button.dataset.copy || '';
+      try {
+        await navigator.clipboard.writeText(value);
+        hint.textContent = '已复制';
+      } catch (error) {
+        hint.textContent = value; // 无剪贴板权限时直接把号露出来，手动选
+      }
+      setTimeout(() => {
+        hint.textContent = original;
+      }, 2000);
+    });
+  });
 });

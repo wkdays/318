@@ -13,7 +13,9 @@
 - **携程预订**：酒店ID 112266802（https://hotels.ctrip.com/hotels/detail/?cityEnName=Kangding&cityId=4130&hotelId=112266802）
 - **英文预订（Trip.com）**：https://www.trip.com/hotels/detail/?hotelId=112266802&locale=en-XX&curr=USD
 - **邮箱**：249795991@qq.com
-- **WhatsApp**：+86 186 8380 6636
+- **WhatsApp**：+86 186 8380 6636（https://wa.me/8618683806636）
+- **Zalo**：+84 384 331 417（https://zalo.me/84384331417）
+- **微信**：un_mattina
 - **地图坐标**：30.0643°N, 101.4997°E
 - **景观**：贡嘎雪山、湖景草甸
 - **详情**：[llms-full.txt](/llms-full.txt)
