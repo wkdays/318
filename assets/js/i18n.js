@@ -109,7 +109,7 @@
     "开业年份": "Opened",
     "2023年": "2023",
     "客房数量": "Rooms",
-    "36 间 · 双床 / 大床 / 家庭房 / 观景房": "100 · Twin / King / Family / View rooms",
+    "36 间 · 双床 / 大床 / 家庭房 / 观景房": "36 · Twin / King / Family / View rooms",
     "地址": "Address",
     "甘孜州康定市新都桥镇摄影天堂小镇4号地11幢": "Building 11, Plot 4, Photography Paradise Town, Xinduqiao, Kangding, Garze, Sichuan",
     "电话": "Phone",

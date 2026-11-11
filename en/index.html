@@ -63,9 +63,10 @@
         href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap"
       />
     </noscript>
-    <link rel="stylesheet" href="assets/css/style.css?v=4" />
-    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
-    <link rel="apple-touch-icon" href="assets/images/logo.svg" />
+    <link rel="stylesheet" href="/assets/css/style.css?v=4" />
+    <link rel="stylesheet" href="/assets/css/chat.css?v=1" />
+    <link rel="icon" type="image/svg+xml" href="/assets/images/logo.svg" />
+    <link rel="apple-touch-icon" href="/assets/images/logo.svg" />
     <link rel="alternate" type="application/rss+xml" title="Xinduqiao Travel" href="/rss.xml" />
     <meta name="dateModified" content="2026-05-18" />
     <meta name="theme-color" content="#8B4513" />
@@ -539,7 +540,7 @@
             <li><a href="#route"><span class="nav-label">Route Explorer<small>Route</small></span></a></li>
             <li><a href="#transport"><span class="nav-label">Transport<small>Transport</small></span></a></li>
             <li><a href="#contact"><span class="nav-label">Contact<small>Contact</small></span></a></li>
-            <li><a href="about.html"><span class="nav-label">About<small>About</small></span></a></li>
+            <li><a href="/en/about.html"><span class="nav-label">About<small>About</small></span></a></li>
             <li class="qr-icon">
               <span class="qr-trigger" title="Scan to follow Dicos">
                 <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -908,7 +909,7 @@
                   </div>
                   <div>
                     <dt>Rooms</dt>
-                    <dd>100 · Twin / King / Family / View rooms </dd>
+                    <dd>36 · Twin / King / Family / View rooms </dd>
                   </div>
                   <div>
                     <dt>Address</dt>
@@ -1269,7 +1270,7 @@
           <a href="#dicos">Dicos</a>
           <a href="#route">Route Explorer</a>
           <a href="#booking">Online Booking</a>
-          <a href="about.html">About</a>
+          <a href="/en/about.html">About</a>
         </div>
         <div class="footer__social">
           <strong>Follow Us</strong>
@@ -1298,7 +1299,71 @@
     
     <!-- 景点数据 -->
     <script>
-      const attractionsData = [ {id: 1, name: "折多山垭口", type: "主要", location: "康定市折多山，altitude 4298 m（30.5°N, 101.8°E）", distance: 43, time: "1 hr"}, {id: 2, name: "泸定桥", type: "主要", location: "泸定县泸定镇，大渡河上（29.9°N, 102.0°E）", distance: 180, time: "3 hr"}, {id: 3, name: "牛背山", type: "主要", location: "泸定县冷碛镇，altitude 2620 m（29.8°N, 102.1°E）", distance: 100, time: "2 hr"}, {id: 4, name: "荷花海国家森林公园", type: "主要", location: "康定市菩沙绒乡莲花湖村，altitude 3960 m（30.0°N, 101.9°E）", distance: 101, time: "2.5 hr"}, {id: 5, name: "十里摄影长廊", type: "主要", location: "新都桥镇东侧318国道沿线（30.1°N, 101.5°E）", distance: 10, time: "15 min"}, {id: 6, name: "塔公草原", type: "主要", location: "康定市塔公乡，altitude 3700 m（30.1°N, 101.4°E）", distance: 33, time: "45 min"}, {id: 7, name: "塔公寺", type: "主要", location: "塔公乡塔公村，萨迦派寺庙（30.1°N, 101.4°E）", distance: 34, time: "50 min"}, {id: 8, name: "雅拉雪山", type: "主要", location: "康定市塔公乡，altitude 5820 m主峰（30.2°N, 101.3°E）", distance: 30, time: "45 min"}, {id: 9, name: "贡嘎山观景台", type: "主要", location: "新都桥镇瓦泽乡，altitude 3500 m（30.1°N, 101.5°E）", distance: 2.4, time: "10 min"}, {id: 10, name: "木雅圣地", type: "主要", location: "康定市呷巴乡俄达村，altitude 4000 m（30.2°N, 101.6°E）", distance: 30, time: "45 min"}, {id: 11, name: "东谷天然盆景", type: "主要", location: "雅江县东谷乡，64 km-long valley（30.0°N, 101.3°E）", distance: 30, time: "40 min"}, {id: 12, name: "康定木格措", type: "主要", location: "康定市野各乡，altitude 3700 m（30.0°N, 101.9°E）", distance: 97, time: "2 hr"}, {id: 13, name: "雅江县城", type: "主要", location: "雅江县城，altitude 2600 m（30.0°N, 101.0°E）", distance: 80, time: "1.5 hr"}, {id: 14, name: "斯丁措", type: "小众", location: "康定市机场旁，高原湖泊altitude 4260 m（30.0°N, 101.7°E）", distance: 40, time: "1 hr"}, {id: 15, name: "冷嘎措", type: "小众", location: "贡嘎乡玉龙西村，altitude 4530 m（29.9°N, 101.6°E）", distance: 80, time: "1.5 hr"}, {id: 16, name: "里索海子", type: "小众", location: "贡嘎乡朔布村，altitude 4550 m（29.9°N, 101.6°E）", distance: 70, time: "1.5 hr"}, {id: 17, name: "子梅垭口", type: "小众", location: "甲根坝乡上木居村，altitude 4500 m（29.9°N, 101.5°E）", distance: 50, time: "1 hr"}, {id: 18, name: "红海子", type: "小众", location: "康定市折多山，altitude 4200 m（30.0°N, 101.7°E）", distance: 27, time: "40 min"}, {id: 19, name: "鱼子西", type: "小众", location: "新都桥镇鱼子西村，altitude 4200 m（30.0°N, 101.4°E）", distance: 40, time: "1 hr"}, {id: 20, name: "格底拉姆", type: "小众", location: "新都桥镇鱼子西村附近，altitude 4200 m（30.0°N, 101.4°E）", distance: 45, time: "1 hr"}, {id: 21, name: "八郎生都", type: "小众", location: "塔公乡八郎生都村，altitude 3700 m（30.1°N, 101.4°E）", distance: 48, time: "1 hr"}, {id: 22, name: "姑弄村", type: "小众", location: "塔公乡姑弄村，altitude 3600 m（30.1°N, 101.4°E）", distance: 45, time: "1 hr"}, {id: 23, name: "甲根坝", type: "小众", location: "甲根坝乡，altitude 3721 m（30.0°N, 101.5°E）", distance: 41, time: "50 min"}, {id: 24, name: "墨石", type: "小众", location: "道孚县八美镇，altitude 3500 m（30.0°N, 101.2°E）", distance: 86, time: "1.5 hr"}, {id: 25, name: "贡嘎北坡观景台", type: "小众", location: "贡嘎乡斯丁措旁，altitude 4000 m（30.0°N, 101.7°E）", distance: 50, time: "1 hr"}, {id: 26, name: "色其卡村", type: "小众", location: "新都桥镇附近藏族村落（30.1°N, 101.5°E）", distance: 10, time: "20 min"}, {id: 27, name: "营官村湿地公园", type: "小众", location: "新都桥镇营官村，altitude 3300 m（30.1°N, 101.5°E）", distance: 5, time: "10 min"}, {id: 28, name: "木雅白塔", type: "小众", location: "木雅圣地内，altitude 4000 m（30.2°N, 101.6°E）", distance: 30, time: "45 min"}, {id: 29, name: "新都桥镇观景点", type: "小众", location: "新都桥镇中心高台（30.1°N, 101.5°E）", distance: 0, time: "0 min"}, {id: 30, name: "居里寺", type: "小众", location: "瓦泽乡居里村，altitude 3500 m（30.1°N, 101.5°E）", distance: 30, time: "40 min"}, {id: 31, name: "下柏桑寺庙", type: "小众", location: "柏桑村附近，altitude 3500 m（30.1°N, 101.5°E）", distance: 20, time: "30 min"}, {id: 32, name: "木雅大寺", type: "小众", location: "塔公乡木雅村，altitude 3600 m（30.1°N, 101.4°E）", distance: 30, time: "45 min"}, {id: 33, name: "姑弄村河谷", type: "小众", location: "姑弄村河谷区，altitude 3600 m（30.1°N, 101.4°E）", distance: 45, time: "1 hr"}, {id: 34, name: "瓦泽村", type: "小众", location: "新都桥镇瓦泽乡（30.1°N, 101.5°E）", distance: 8, time: "15 min"}, {id: 35, name: "日车村", type: "小众", location: "甲根坝乡日车村，altitude 3700 m（30.0°N, 101.5°E）", distance: 41, time: "50 min"}, {id: 36, name: "泽桑拉空中花园", type: "小众", location: "甲根坝乡泽桑拉，altitude 3500 m（30.0°N, 101.5°E）", distance: 27, time: "40 min"}, {id: 37, name: "惠远寺", type: "小众", location: "道孚县协德乡，altitude 3550 m（30.0°N, 101.2°E）", distance: 80, time: "1.5 hr"}, {id: 38, name: "莲花湖", type: "小众", location: "康定市菩沙绒乡，altitude 3800 m（30.0°N, 101.9°E）", distance: 100, time: "2 hr"}, {id: 39, name: "措普沟", type: "小众", location: "巴塘县措普沟，altitude 3000-4000 m（30.0°N, 99.8°E）", distance: 305, time: "5 hr"}, {id: 40, name: "措卡湖", type: "小众", location: "新龙县麻日乡，altitude 3800 m（30.0°N, 101.1°E）", distance: 200, time: "4 hr"}, {id: 41, name: "中古村", type: "小众", location: "道孚县八美镇中古村（30.0°N, 101.2°E）", distance: 80, time: "1.5 hr"}, {id: 42, name: "云顶天宫昌列寺", type: "小众", location: "理塘县昌列乡，altitude 4000 m（30.0°N, 100.9°E）", distance: 150, time: "3 hr"}, {id: 43, name: "董马村", type: "小众", location: "甲根坝乡董马村，altitude 3700 m（30.0°N, 101.5°E）", distance: 40, time: "50 min"}, {id: 44, name: "木雅贡嘎地区", type: "小众", location: "木雅圣地贡嘎观景点（30.2°N, 101.6°E）", distance: 30, time: "45 min"}, {id: 45, name: "董马藏寨", type: "小众", location: "董马村藏寨群，altitude 3700 m（30.0°N, 101.5°E）", distance: 40, time: "50 min"} ]; // 路线交互功能 document.addEventListener('DOMContentLoaded', function() { const slider = document.getElementById('distance-slider'); const car = document.getElementById('route-car'); const progress = document.getElementById('route-progress'); const currentDistance = document.getElementById('current-distance'); const currentTime = document.getElementById('current-time'); const attractionsGrid = document.getElementById('attractions-grid'); if (!slider || !car || !progress || !currentDistance || !currentTime || !attractionsGrid) { return; } // 更新景点列表 function updateAttractions(distance) { const filteredAttractions = attractionsData .filter(attraction => attraction.distance <= distance)
+      const attractionsData = [
+        {id: 1, name: "折多山垭口", type: "主要", location: "康定市折多山，altitude 4298 m（30.5°N, 101.8°E）", distance: 43, time: "1 hr"},
+        {id: 2, name: "泸定桥", type: "主要", location: "泸定县泸定镇，大渡河上（29.9°N, 102.0°E）", distance: 180, time: "3 hr"},
+        {id: 3, name: "牛背山", type: "主要", location: "泸定县冷碛镇，altitude 2620 m（29.8°N, 102.1°E）", distance: 100, time: "2 hr"},
+        {id: 4, name: "荷花海国家森林公园", type: "主要", location: "康定市菩沙绒乡莲花湖村，altitude 3960 m（30.0°N, 101.9°E）", distance: 101, time: "2.5 hr"},
+        {id: 5, name: "十里摄影长廊", type: "主要", location: "新都桥镇东侧318国道沿线（30.1°N, 101.5°E）", distance: 10, time: "15 min"},
+        {id: 6, name: "塔公草原", type: "主要", location: "康定市塔公乡，altitude 3700 m（30.1°N, 101.4°E）", distance: 33, time: "45 min"},
+        {id: 7, name: "塔公寺", type: "主要", location: "塔公乡塔公村，萨迦派寺庙（30.1°N, 101.4°E）", distance: 34, time: "50 min"},
+        {id: 8, name: "雅拉雪山", type: "主要", location: "康定市塔公乡，altitude 5820 m主峰（30.2°N, 101.3°E）", distance: 30, time: "45 min"},
+        {id: 9, name: "贡嘎山观景台", type: "主要", location: "新都桥镇瓦泽乡，altitude 3500 m（30.1°N, 101.5°E）", distance: 2.4, time: "10 min"},
+        {id: 10, name: "木雅圣地", type: "主要", location: "康定市呷巴乡俄达村，altitude 4000 m（30.2°N, 101.6°E）", distance: 30, time: "45 min"},
+        {id: 11, name: "东谷天然盆景", type: "主要", location: "雅江县东谷乡，64 km-long valley（30.0°N, 101.3°E）", distance: 30, time: "40 min"},
+        {id: 12, name: "康定木格措", type: "主要", location: "康定市野各乡，altitude 3700 m（30.0°N, 101.9°E）", distance: 97, time: "2 hr"},
+        {id: 13, name: "雅江县城", type: "主要", location: "雅江县城，altitude 2600 m（30.0°N, 101.0°E）", distance: 80, time: "1.5 hr"},
+        {id: 14, name: "斯丁措", type: "小众", location: "康定市机场旁，高原湖泊altitude 4260 m（30.0°N, 101.7°E）", distance: 40, time: "1 hr"},
+        {id: 15, name: "冷嘎措", type: "小众", location: "贡嘎乡玉龙西村，altitude 4530 m（29.9°N, 101.6°E）", distance: 80, time: "1.5 hr"},
+        {id: 16, name: "里索海子", type: "小众", location: "贡嘎乡朔布村，altitude 4550 m（29.9°N, 101.6°E）", distance: 70, time: "1.5 hr"},
+        {id: 17, name: "子梅垭口", type: "小众", location: "甲根坝乡上木居村，altitude 4500 m（29.9°N, 101.5°E）", distance: 50, time: "1 hr"},
+        {id: 18, name: "红海子", type: "小众", location: "康定市折多山，altitude 4200 m（30.0°N, 101.7°E）", distance: 27, time: "40 min"},
+        {id: 19, name: "鱼子西", type: "小众", location: "新都桥镇鱼子西村，altitude 4200 m（30.0°N, 101.4°E）", distance: 40, time: "1 hr"},
+        {id: 20, name: "格底拉姆", type: "小众", location: "新都桥镇鱼子西村附近，altitude 4200 m（30.0°N, 101.4°E）", distance: 45, time: "1 hr"},
+        {id: 21, name: "八郎生都", type: "小众", location: "塔公乡八郎生都村，altitude 3700 m（30.1°N, 101.4°E）", distance: 48, time: "1 hr"},
+        {id: 22, name: "姑弄村", type: "小众", location: "塔公乡姑弄村，altitude 3600 m（30.1°N, 101.4°E）", distance: 45, time: "1 hr"},
+        {id: 23, name: "甲根坝", type: "小众", location: "甲根坝乡，altitude 3721 m（30.0°N, 101.5°E）", distance: 41, time: "50 min"},
+        {id: 24, name: "墨石", type: "小众", location: "道孚县八美镇，altitude 3500 m（30.0°N, 101.2°E）", distance: 86, time: "1.5 hr"},
+        {id: 25, name: "贡嘎北坡观景台", type: "小众", location: "贡嘎乡斯丁措旁，altitude 4000 m（30.0°N, 101.7°E）", distance: 50, time: "1 hr"},
+        {id: 26, name: "色其卡村", type: "小众", location: "新都桥镇附近藏族村落（30.1°N, 101.5°E）", distance: 10, time: "20 min"},
+        {id: 27, name: "营官村湿地公园", type: "小众", location: "新都桥镇营官村，altitude 3300 m（30.1°N, 101.5°E）", distance: 5, time: "10 min"},
+        {id: 28, name: "木雅白塔", type: "小众", location: "木雅圣地内，altitude 4000 m（30.2°N, 101.6°E）", distance: 30, time: "45 min"},
+        {id: 29, name: "新都桥镇观景点", type: "小众", location: "新都桥镇中心高台（30.1°N, 101.5°E）", distance: 0, time: "0 min"},
+        {id: 30, name: "居里寺", type: "小众", location: "瓦泽乡居里村，altitude 3500 m（30.1°N, 101.5°E）", distance: 30, time: "40 min"},
+        {id: 31, name: "下柏桑寺庙", type: "小众", location: "柏桑村附近，altitude 3500 m（30.1°N, 101.5°E）", distance: 20, time: "30 min"},
+        {id: 32, name: "木雅大寺", type: "小众", location: "塔公乡木雅村，altitude 3600 m（30.1°N, 101.4°E）", distance: 30, time: "45 min"},
+        {id: 33, name: "姑弄村河谷", type: "小众", location: "姑弄村河谷区，altitude 3600 m（30.1°N, 101.4°E）", distance: 45, time: "1 hr"},
+        {id: 34, name: "瓦泽村", type: "小众", location: "新都桥镇瓦泽乡（30.1°N, 101.5°E）", distance: 8, time: "15 min"},
+        {id: 35, name: "日车村", type: "小众", location: "甲根坝乡日车村，altitude 3700 m（30.0°N, 101.5°E）", distance: 41, time: "50 min"},
+        {id: 36, name: "泽桑拉空中花园", type: "小众", location: "甲根坝乡泽桑拉，altitude 3500 m（30.0°N, 101.5°E）", distance: 27, time: "40 min"},
+        {id: 37, name: "惠远寺", type: "小众", location: "道孚县协德乡，altitude 3550 m（30.0°N, 101.2°E）", distance: 80, time: "1.5 hr"},
+        {id: 38, name: "莲花湖", type: "小众", location: "康定市菩沙绒乡，altitude 3800 m（30.0°N, 101.9°E）", distance: 100, time: "2 hr"},
+        {id: 39, name: "措普沟", type: "小众", location: "巴塘县措普沟，altitude 3000-4000 m（30.0°N, 99.8°E）", distance: 305, time: "5 hr"},
+        {id: 40, name: "措卡湖", type: "小众", location: "新龙县麻日乡，altitude 3800 m（30.0°N, 101.1°E）", distance: 200, time: "4 hr"},
+        {id: 41, name: "中古村", type: "小众", location: "道孚县八美镇中古村（30.0°N, 101.2°E）", distance: 80, time: "1.5 hr"},
+        {id: 42, name: "云顶天宫昌列寺", type: "小众", location: "理塘县昌列乡，altitude 4000 m（30.0°N, 100.9°E）", distance: 150, time: "3 hr"},
+        {id: 43, name: "董马村", type: "小众", location: "甲根坝乡董马村，altitude 3700 m（30.0°N, 101.5°E）", distance: 40, time: "50 min"},
+        {id: 44, name: "木雅贡嘎地区", type: "小众", location: "木雅圣地贡嘎观景点（30.2°N, 101.6°E）", distance: 30, time: "45 min"},
+        {id: 45, name: "董马藏寨", type: "小众", location: "董马村藏寨群，altitude 3700 m（30.0°N, 101.5°E）", distance: 40, time: "50 min"}
+      ];
+      
+      // 路线交互功能
+      document.addEventListener('DOMContentLoaded', function() {
+        const slider = document.getElementById('distance-slider');
+        const car = document.getElementById('route-car');
+        const progress = document.getElementById('route-progress');
+        const currentDistance = document.getElementById('current-distance');
+        const currentTime = document.getElementById('current-time');
+        const attractionsGrid = document.getElementById('attractions-grid');
+        
+        if (!slider || !car || !progress || !currentDistance || !currentTime || !attractionsGrid) {
+          return;
+        }
+        
+        // 更新景点列表
+        function updateAttractions(distance) {
+          const filteredAttractions = attractionsData
+            .filter(attraction => attraction.distance <= distance)
             .sort((a, b) => b.distance - a.distance); // 按距离倒序排序
           
           attractionsGrid.innerHTML = '';
@@ -1357,9 +1422,13 @@
       });
     </script>
     
-    <script src="assets/js/i18n.js?v=4" defer></script>
+    <script src="/assets/js/i18n.js?v=4" defer></script>
+    
+    
+    
+    <script src="/assets/js/travel-assistant.js?v=3" defer></script>
     <script defer src="https://stats.yongli.wang/script.js" data-website-id="345b3488-3ef8-46df-80ab-b1b8038acaa6"></script>
-    <script src="assets/js/main.js?v=4" defer></script>
+    <script src="/assets/js/main.js?v=4" defer></script>
     <noscript>
       <div class="no-js-notice">
         <h3>Xinduqiao Travel Information</h3>

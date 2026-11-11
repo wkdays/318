@@ -17,12 +17,13 @@ function translateText(value) {
   const key = trimmed.replace(/&amp;/g, "&");
   if (translations[key]) return value.replace(value.trim(), translations[key]);
   if (translations[trimmed]) return value.replace(value.trim(), translations[trimmed]);
-  const fallback = trimmed
+  // 在原始字符串上做替换：不能拿压平空白的 trimmed，否则会把内联脚本的换行吃掉
+  const fallback = value
     .replace(/(\d+(?:\.\d+)?)小时/g, "$1 hr")
     .replace(/(\d+)分钟/g, "$1 min")
     .replace(/海拔约?(\d+(?:-\d+)?)米/g, "altitude $1 m")
     .replace(/全长(\d+)km峡谷/g, "$1 km-long valley");
-  if (fallback !== trimmed) return value.replace(value.trim(), fallback);
+  if (fallback !== value) return fallback;
   return null;
 }
 
@@ -95,6 +96,12 @@ for (const [from, to, url] of pages) {
     .replace(/lang="zh-CN"/g, 'lang="en"')
     // 语言切换在静态英文页上改成真实链接，爬虫能跟，用户也能回中文站
     .replace(/<button[^>]*id="language-toggle"[^>]*>.*?<\/button>/s, '<a class="language-toggle" href="/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中文</a>');
+
+  // /en/ 目录下的相对路径会解析成 /en/assets/...，必须改成根相对路径，否则英文页全部资源 404
+  page = page
+    .replace(/(href|src)="assets\//g, '$1="/assets/')
+    .replace(/href="index\.html"/g, 'href="/en/"')
+    .replace(/href="about\.html"/g, 'href="/en/about.html"');
 
   // 先清掉从中文页带来的 hreflang，避免重复声明
   page = page.replace(/\n\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*"\s*\/?>/g, "");
