@@ -7,34 +7,54 @@
   font-family: var(--font-body);
 }
 
+/* 图标按钮：圆形暖色底 + 金色外圈，读起来是藏式圆牌，功能是通用客服气泡 */
 .chat__launcher {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.85rem 1.15rem;
-  border: 0;
-  border-radius: 999px;
-  background: var(--color-primary);
-  color: #fff;
-  font: 600 0.85rem/1 var(--font-body);
-  letter-spacing: 0.04em;
-  box-shadow: var(--shadow-floating);
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0;
+  border: 2px solid rgba(183, 138, 91, 0.85);
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  color: #fffdf7;
+  box-shadow: var(--shadow-floating), inset 0 0 0 3px rgba(255, 253, 247, 0.22);
   cursor: pointer;
-  transition: transform var(--transition-base), background var(--transition-base);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
 }
 
 .chat__launcher:hover,
 .chat__launcher:focus-visible {
-  background: #b4552f;
-  transform: translateY(-2px);
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: var(--shadow-floating), inset 0 0 0 3px rgba(255, 253, 247, 0.35);
 }
 
 .chat__launcher svg {
-  width: 18px;
-  height: 18px;
+  width: 1.55rem;
+  height: 1.55rem;
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.8;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+
+.chat__launcher svg circle {
+  fill: currentColor;
+  stroke: none;
+}
+
+/* 在线小绿点 */
+.chat__launcher::after {
+  content: "";
+  position: absolute;
+  right: 0.15rem;
+  bottom: 0.2rem;
+  width: 0.6rem;
+  height: 0.6rem;
+  border: 2px solid var(--color-bg);
+  border-radius: 50%;
+  background: #4caf7d;
 }
 
 .chat__panel {
@@ -197,11 +217,5 @@
   .chat__panel {
     width: calc(100vw - 1.5rem);
     max-height: 74vh;
-  }
-  .chat__launcher span {
-    display: none;
-  }
-  .chat__launcher {
-    padding: 0.95rem;
   }
 }
