@@ -1,0 +1,475 @@
+// 生成 /guide/ 下的中文答案页：一个模板 + 一份内容表，保证头尾、结构化数据一致
+// 改完内容重跑：node scripts/build-guides.js
+const fs = require("fs");
+const path = require("path");
+
+const root = path.join(__dirname, "..");
+const BASE = "https://318.yongli.wang";
+const OUT = path.join(root, "guide");
+
+const CTX = {
+  hotel: "柏曼酒店（康定新都桥摄影天堂小镇店）",
+  address: "四川省甘孜州康定市新都桥镇摄影天堂小镇4号地11幢",
+  ctrip: "https://hotels.ctrip.com/hotels/detail/?cityEnName=Kangding&cityId=4130&hotelId=112266802",
+  trip: "https://www.trip.com/hotels/detail/?hotelId=112266802&locale=en-XX&curr=USD",
+  whatsapp: "https://wa.me/8618683806636",
+};
+
+const pages = [
+  {
+    slug: "chengdu-to-xinduqiao",
+    title: "成都到新都桥怎么走？自驾、班车、用时与路况（2026）",
+    description: "成都到新都桥约330公里，自驾经雅康高速到康定、翻折多山，正常5–7小时。含自驾路线、班车方案、加油补给、冬季管制与高反提醒。",
+    h1: "成都到新都桥怎么走",
+    lede: "从成都到新都桥约 <strong>330 公里</strong>，自驾走雅康高速到康定、再翻折多山垭口（4298 米），正常 <strong>5–7 小时</strong>。一天能到，但建议早上 7 点前出发，天黑前落脚。",
+    sections: [
+      {
+        h2: "自驾路线：成都 → 康定 → 折多山 → 新都桥",
+        html: `<ol>
+          <li><strong>成都 → 康定</strong>：走雅康高速（雅安—康定），约 4 小时。中途在雅安或泸定服务区休息。</li>
+          <li><strong>康定 → 折多山垭口</strong>：约 30 公里盘山路，正常 1 小时。垭口海拔 4298 米，是全程最高点。</li>
+          <li><strong>折多山垭口 → 新都桥</strong>：下坡 43 公里，约 1 小时，海拔降到 3300 米。</li>
+        </ol>
+        <p>全程高速加国道，路况整体好，弯道多、货车多，雨雪天要放慢。</p>`,
+      },
+      {
+        h2: "一天能不能到",
+        html: `<p>能。多数人早上 7 点从成都出发，中午在康定吃饭，下午 3–5 点到新都桥。留出堵车和垭口停留的时间，不要卡着天黑赶路——折多山夜里起雾很常见。</p>`,
+      },
+      {
+        h2: "不开车怎么去",
+        html: `<ul>
+          <li><strong>班车</strong>：成都（新南门、石羊场等车站）有到康定的班车，约 7 小时；康定到新都桥也有班车，但班次少，下午基本没有车，别指望到了康定再临时买票。</li>
+          <li><strong>拼车 / 包车</strong>：康定汽车站附近有跑新都桥、塔公方向的拼车，人满就走。</li>
+          <li><strong>飞机</strong>：康定机场（海拔 4280 米）有成都航班，落地后仍需 1 小时车程到新都桥；直飞高原机场更容易高反，第一次上高原不推荐。</li>
+        </ul>`,
+      },
+      {
+        h2: "加油、吃饭与补给",
+        html: `<p>康定市区和新都桥镇都有加油站，翻折多山之前把油加满——垭口没有加油站。康定是最后一处有正经餐馆和超市的地方，水果、水、氧气罐可以在康定买齐。</p>`,
+      },
+      {
+        h2: "冬季与雨季的路况",
+        html: `<ul>
+          <li><strong>11 月 – 3 月</strong>：折多山有积雪和暗冰，可能临时交通管制，出发前查当天路况；建议带防滑链，不要夜间翻山。</li>
+          <li><strong>6 – 8 月</strong>：午后雷雨多，山区易塌方，尽量上午赶路。</li>
+          <li>雅康高速在极端天气也会管制，预留半天机动时间比较稳。</li>
+        </ul>`,
+      },
+      {
+        h2: "翻垭口时的海拔提醒",
+        html: `<p>一天之内从 500 米升到 4298 米，最容易在这一段不舒服。垭口不要跑跳、不要久留拍照半小时以上；当晚到新都桥别洗澡、别喝酒、早点睡。房间里如果有供氧设备，它只能缓解室内缺氧感，不能治高原反应。</p>`,
+      },
+    ],
+    faq: [
+      ["成都到新都桥开车要多久？", "约 330 公里，正常 5–7 小时：成都到康定约 4 小时（雅康高速），康定翻折多山到新都桥约 2 小时。"],
+      ["成都到新都桥有高铁或火车吗？", "没有直达铁路。可以先坐车到康定，再转班车或拼车；康定机场有成都航班，但落地海拔 4280 米，第一次上高原不建议直飞。"],
+      ["冬天能自驾去新都桥吗？", "能，但折多山 11 月到 3 月有积雪和暗冰，可能临时管制。带防滑链、白天翻山、出发前查路况。"],
+    ],
+  },
+  {
+    slug: "altitude-sickness",
+    title: "新都桥海拔多少？会高反吗？症状、应对与什么时候必须下撤",
+    description: "新都桥海拔约3300米，折多山垭口4298米。多数人只有轻微头痛失眠，严重高反少见。含各点海拔、常见症状、房间供氧的实际作用、必须下撤的信号。",
+    h1: "新都桥海拔多少？会不会高反",
+    lede: "新都桥镇海拔约 <strong>3300 米</strong>——比拉萨（3650 米）略低，但比康定（2560 米）高不少。多数人会有轻微头痛、睡不好，<strong>严重高反并不常见</strong>，但要知道什么情况必须下撤。",
+    sections: [
+      {
+        h2: "沿线各点海拔",
+        html: `<table>
+          <thead><tr><th>地点</th><th>海拔</th></tr></thead>
+          <tbody>
+            <tr><td>成都</td><td>约 500 m</td></tr>
+            <tr><td>康定市区</td><td>约 2560 m（最近的下撤点）</td></tr>
+            <tr><td>新都桥镇</td><td>约 3300 m</td></tr>
+            <tr><td>塔公草原</td><td>3700 m</td></tr>
+            <tr><td>贡嘎山观景台</td><td>3500 m</td></tr>
+            <tr><td>鱼子西</td><td>4200 m</td></tr>
+            <tr><td>折多山垭口</td><td>4298 m</td></tr>
+            <tr><td>子梅垭口</td><td>4500 m</td></tr>
+          </tbody>
+        </table>`,
+      },
+      {
+        h2: "常见症状与应对",
+        html: `<p>头痛、头晕、睡不好、食欲差、轻微恶心，通常在到达后 6–12 小时出现，1–2 天适应后减轻。</p>
+        <ul>
+          <li>到了别急着活动，先休息，多喝水。</li>
+          <li>当晚不洗澡、不喝酒、不熬夜——这三件事最容易把轻微不适放大。</li>
+          <li>头痛影响睡觉可以用常见的止痛药，但别靠药硬撑行程。</li>
+          <li>保暖比什么都重要，感冒会让高反更难恢复。</li>
+        </ul>`,
+      },
+      {
+        h2: "房间里的供氧设备能起什么作用",
+        html: `<p>供氧设备能改善室内空气含氧量，缓解「睡不踏实、胸闷」的缺氧感，<strong>但它不是治疗手段</strong>。高反的根源是身体在适应低氧环境，设备只是辅助。真出现明显症状，还是要休息、下撤或就医。</p>`,
+      },
+      {
+        h2: "这些情况必须下撤就医",
+        html: `<ul>
+          <li>休息和吸氧后仍然呼吸急促、静息时喘不上气</li>
+          <li>意识模糊、走路不稳、说话混乱</li>
+          <li>持续呕吐、剧烈头痛止不住</li>
+          <li>咳嗽带粉红色泡沫痰（这是肺水肿信号）</li>
+        </ul>
+        <p>出现上述任何一条，立刻下撤到康定（约 2560 米，2 小时车程）并就医，不要在新都桥硬扛一晚。</p>`,
+      },
+      {
+        h2: "谁要格外小心",
+        html: `<p>正在感冒发烧、有心肺疾病史、孕妇、以及 3 岁以下的幼儿，上高原前请先问医生。刚做过手术、严重贫血、血压控制不好的情况也不适合直接上 4000 米以上。</p>`,
+      },
+    ],
+    faq: [
+      ["新都桥海拔多少？", "新都桥镇海拔约 3300 米，周边折多山垭口 4298 米、塔公草原 3700 米、鱼子西 4200 米。"],
+      ["房间供氧能治高原反应吗？", "不能。供氧设备只缓解室内缺氧感，高原反应靠身体适应，出现明显症状要休息、下撤或就医。"],
+      ["出现高反应该下撤到哪里？", "康定市区海拔约 2560 米，距新都桥约 2 小时车程，是最近的下撤点，有医院和药店。"],
+    ],
+  },
+  {
+    slug: "best-time-to-visit",
+    title: "新都桥几月去最好？逐月季节、秋色时间与天气",
+    description: "新都桥最佳时间是9月中到11月初（秋色+晴天），其次3–5月人少。7–8月雨季云厚常遮雪山，12–2月雪景但垭口易管制。逐月说明与拍照时段。",
+    h1: "新都桥几月去最好",
+    lede: "如果你想看「摄影天堂」那张经典画面，答案是 <strong>9 月中到 11 月初</strong>：杨树转黄、雪山清楚、晴天多。想避开人群就是 <strong>3–5 月</strong>，代价是草还没绿。",
+    sections: [
+      {
+        h2: "逐月对照",
+        html: `<table>
+          <thead><tr><th>月份</th><th>看什么</th><th>要注意</th></tr></thead>
+          <tbody>
+            <tr><td>3–5 月</td><td>人少，雪线低，雪山轮廓清楚</td><td>草未绿、风大、昼夜温差大</td></tr>
+            <tr><td>6 月</td><td>草开始绿，野花</td><td>进入雨季后云层变厚</td></tr>
+            <tr><td>7–8 月</td><td>草原最绿，牧民活动多</td><td>雨季：午后雷雨、常遮雪山、路面湿滑</td></tr>
+            <tr><td>9–10 月</td><td><strong>秋色峰值</strong>：黄叶 + 雪山 + 晴天</td><td>国庆人多、房价高，10 月中下旬最好</td></tr>
+            <tr><td>11 月</td><td>秋色尾声，游客少</td><td>昼夜温差大，垭口开始有冰</td></tr>
+            <tr><td>12–2 月</td><td>雪景、人极少</td><td>折多山易积雪管制，需防滑链</td></tr>
+          </tbody>
+        </table>`,
+      },
+      {
+        h2: "一天里什么时候最好拍",
+        html: `<p>日出后一小时和日落前一小时，光线斜、影子长，是十里摄影长廊最出片的时候。中午光硬，适合赶路而不是拍照。想拍贡嘎日照金山，需要早起去视野开阔的观景点，云量决定成败，多留一天更稳。</p>`,
+      },
+      {
+        h2: "不同季节要带什么",
+        html: `<ul>
+          <li><strong>全年</strong>：防晒帽、墨镜、SPF50+ 防晒霜——海拔 3300 米紫外线比平原强得多。</li>
+          <li><strong>秋冬</strong>：冲锋衣 + 抓绒 + 保暖内衣，早晚接近 0℃；11 月后带手套。</li>
+          <li><strong>雨季</strong>：防水外套、防滑鞋，相机防水袋。</li>
+          <li><strong>冬季自驾</strong>：防滑链、玻璃水防冻、备一床毯子。</li>
+        </ul>`,
+      },
+      {
+        h2: "节假日怎么避",
+        html: `<p>国庆（10 月 1–7 日）和五一（5 月 1–5 日）是川西最挤的时候：折多山可能排队、房价翻倍。能调休就避开，或者把行程错开两天——10 月 8 日之后人立刻少一半，叶子还在。</p>`,
+      },
+    ],
+    faq: [
+      ["新都桥秋天什么时候最美？", "9 月中到 11 月初，峰值在 10 月中下旬。国庆期间人多价高，10 月 8 日之后是性价比最高的窗口。"],
+      ["7–8 月去新都桥合适吗？", "草原最绿，但正值雨季：午后雷雨多、雪山常被云遮、路面湿滑。要拍雪山不建议这个时段。"],
+      ["新都桥冬天能去吗？", "能，人少、有雪景，但折多山 12 月到 2 月易积雪管制，需要防滑链并避开夜间翻山。"],
+    ],
+  },
+  {
+    slug: "where-to-stay",
+    title: "新都桥住哪里？三个区域怎么选，挑酒店看哪几点",
+    description: "新都桥住宿分镇上、摄影长廊沿线、塔公方向三片。带老人小孩优先看供氧和地暖，拍日出选长廊沿线。含柏曼酒店（36间、2023开业、含早餐）信息与预订渠道。",
+    h1: "新都桥住哪里",
+    lede: "新都桥的住宿分三片，选错地方会多跑很多路。简单说：<strong>吃饭补给住镇上，拍日出住十里摄影长廊沿线，往塔公走可以住塔公方向</strong>。带老人小孩的，优先看有没有供氧和地暖。",
+    sections: [
+      {
+        h2: "三个区域怎么选",
+        html: `<table>
+          <thead><tr><th>区域</th><th>优点</th><th>代价</th></tr></thead>
+          <tbody>
+            <tr><td>镇上（摄影天堂小镇一带）</td><td>吃饭、超市、加油站都在附近，去各方向都方便</td><td>景观不如沿线开阔</td></tr>
+            <tr><td>十里摄影长廊沿线</td><td>出门就是经典机位，拍日出日落方便</td><td>吃饭要开车回镇上</td></tr>
+            <tr><td>塔公方向</td><td>离塔公草原、雅拉雪山近</td><td>离新都桥镇上远，补给不便</td></tr>
+          </tbody>
+        </table>`,
+      },
+      {
+        h2: "挑酒店看这几点",
+        html: `<ul>
+          <li><strong>供氧设备</strong>：第一次上 3300 米，房间有供氧会睡得踏实些（注意：设备只缓解缺氧感，不治高反）。</li>
+          <li><strong>地暖 / 取暖</strong>：新都桥早晚温差大，10 月到 4 月夜里很冷，空调制热在高海拔效果一般，地暖更稳。</li>
+          <li><strong>早餐</strong>：镇上早餐选择有限，含早能省一趟出门。</li>
+          <li><strong>停车</strong>：自驾为主，确认能停车再订。</li>
+          <li><strong>房型</strong>：带娃看家庭房，两人看双床或大床，怕吵问一下朝向和隔音。</li>
+        </ul>`,
+      },
+      {
+        h2: "柏曼酒店（康定新都桥摄影天堂小镇店）",
+        html: `<ul>
+          <li><strong>开业</strong>：2023 年，<strong>客房 36 间</strong>：双床 / 大床 / 家庭房 / 观景房</li>
+          <li><strong>设施</strong>：全屋智能、中央地暖、自有供氧设备、空气净化、免费 Wi-Fi</li>
+          <li><strong>早餐</strong>：住店含免费早餐，酒店餐厅供应</li>
+          <li><strong>景观</strong>：前山景，后湖景草甸，可远眺贡嘎雪山</li>
+          <li><strong>地址</strong>：${CTX.address}</li>
+          <li><strong>电话</strong>：+86 836 282 5333 / +86 177 3896 4860 / +86 183 8367 1221</li>
+        </ul>
+        <p>房价随日期和房型变化，以预订页面当天价格为准。</p>`,
+      },
+      {
+        h2: "怎么订",
+        html: `<ul>
+          <li>国内：<a href="${CTX.ctrip}" target="_blank" rel="noopener noreferrer">携程</a>（酒店 ID 112266802）</li>
+          <li>海外：<a href="${CTX.trip}" target="_blank" rel="noopener noreferrer">Trip.com</a>、<a href="${CTX.whatsapp}" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+          <li>问路、问房型、问高反：右下角在线顾问，或者直接微信 <strong>un_mattina</strong></li>
+        </ul>`,
+      },
+    ],
+    faq: [
+      ["新都桥住宿住哪个区域好？", "吃饭补给方便住镇上；拍日出日落住十里摄影长廊沿线；行程以塔公草原为主可以住塔公方向。"],
+      ["第一次上高原选酒店要注意什么？", "优先看房间有没有供氧设备和地暖，其次是含早、停车和房型。供氧只缓解缺氧感，不能替代适应和就医。"],
+      ["新都桥的酒店需要提前订吗？", "国庆、五一和 10 月秋色季建议提前订；淡季当天到店通常也有房，但景观房型会先满。"],
+    ],
+  },
+  {
+    slug: "3-day-itinerary",
+    title: "新都桥 3 天怎么玩？周边路线、公里数与每天安排",
+    description: "新都桥三天行程：第一天成都进来，第二天塔公草原与雅拉雪山，第三天姑弄村或鱼子西看日出后返程。含每段公里数、用时和海拔。",
+    h1: "新都桥 3 天怎么玩",
+    lede: "3 天刚好够：<strong>第一天进来、第二天塔公方向、第三天看了日出再返程</strong>。新都桥本身不大，值得花时间的是周边——塔公草原、雅拉雪山、甲根坝、姑弄村。",
+    sections: [
+      {
+        h2: "第 1 天：成都 → 康定 → 折多山 → 新都桥",
+        html: `<p>约 330 公里，5–7 小时。中午在康定吃饭、补给水果和水，下午翻折多山垭口（4298 米），傍晚到新都桥（3300 米）。</p>
+        <p><strong>晚上不要安排活动</strong>：不洗澡、不喝酒、早睡，让身体先适应第一晚。</p>`,
+      },
+      {
+        h2: "第 2 天：甲根坝 + 塔公草原 + 雅拉雪山",
+        html: `<ul>
+          <li><strong>上午</strong>：甲根坝方向，提弄村一带的田园和光影（半天）</li>
+          <li><strong>中午</strong>：回新都桥吃饭，或带干粮</li>
+          <li><strong>下午</strong>：塔公草原（33 公里 / 45 分钟 / 3700 米）、塔公寺（34 公里 / 50 分钟）、雅拉雪山观景（30 公里 / 45 分钟）</li>
+        </ul>
+        <p>塔公比新都桥高 400 米，风大，穿够再下车。</p>`,
+      },
+      {
+        h2: "第 3 天：姑弄村 / 鱼子西看日出 → 返程",
+        html: `<ul>
+          <li><strong>姑弄村</strong>：45 公里 / 1 小时 / 3600 米，藏寨与山脊，安静</li>
+          <li><strong>鱼子西</strong>：40 公里 / 1 小时 / 4200 米，日出、星空机位，路况一般，底盘低的车慢点开</li>
+          <li><strong>贡嘎山观景台</strong>：2.4 公里 / 10 分钟 / 3500 米，时间紧就去这里</li>
+        </ul>
+        <p>看完日出回酒店吃早餐再退房，返程留出 6 小时，别把折多山卡在夜里。</p>`,
+      },
+      {
+        h2: "只有 2 天怎么压缩",
+        html: `<p>砍掉塔公那一整天：第一天进来，第二天早上十里摄影长廊拍日出，中午去塔公看一眼草原，下午直接返程。累但可行。</p>`,
+      },
+      {
+        h2: "每天要留意的三件事",
+        html: `<ul>
+          <li><strong>加油</strong>：出发前在镇上把油加满，塔公方向和鱼子西没有像样的加油站。</li>
+          <li><strong>日照</strong>：日出约 7:00–7:40、日落约 18:30–19:30（随季节变化），提前 40 分钟到机位。</li>
+          <li><strong>海拔</strong>：鱼子西 4200 米、子梅垭口 4500 米，上去别跑跳，有不适就下撤。</li>
+        </ul>`,
+      },
+    ],
+    faq: [
+      ["新都桥玩几天合适？", "3 天最舒服：一天进来，一天塔公方向，一天看日出后返程。2 天要砍掉塔公，4 天可以加子梅垭口或冷嘎措。"],
+      ["新都桥周边最值得去的地方？", "塔公草原与雅拉雪山（33–34 公里）、甲根坝田园、姑弄村藏寨、鱼子西日出星空、贡嘎山观景台（2.4 公里）。"],
+      ["鱼子西的路况怎么样？", "40 公里约 1 小时，最后一段是碎石土路，底盘低的车要慢，雨雪后不建议前往。"],
+    ],
+  },
+];
+
+function esc(s) {
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+function ldArticle(p, url) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: p.h1,
+    description: p.description,
+    inLanguage: "zh-CN",
+    mainEntityOfPage: url,
+    author: { "@type": "Organization", name: "新都桥旅行", url: BASE + "/" },
+    publisher: { "@type": "Organization", name: "新都桥旅行", url: BASE + "/" },
+    about: { "@type": "Place", name: "新都桥", address: "四川省甘孜州康定市新都桥镇" },
+    datePublished: "2026-11-12",
+    dateModified: "2026-11-12",
+  };
+}
+
+function ldFaq(p) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: p.faq.map(([q, a]) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  };
+}
+
+function ldCrumb(p, url) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "新都桥旅行", item: BASE + "/" },
+      { "@type": "ListItem", position: 2, name: "旅行指南", item: BASE + "/guide/" },
+      { "@type": "ListItem", position: 3, name: p.h1, item: url },
+    ],
+  };
+}
+
+function render(p, all) {
+  const url = `${BASE}/guide/${p.slug}.html`;
+  const nav = all
+    .filter((x) => x.slug !== p.slug)
+    .map((x) => `<li><a href="/guide/${x.slug}.html">${x.h1}</a></li>`)
+    .join("\n            ");
+
+  return `<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${p.title}</title>
+  <meta name="description" content="${p.description}">
+  <link rel="canonical" href="${url}" />
+  <link rel="alternate" hreflang="zh-CN" href="${url}" />
+  <link rel="alternate" hreflang="x-default" href="${url}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="${p.h1}" />
+  <meta property="og:description" content="${p.description}" />
+  <meta property="og:url" content="${url}" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=6">
+  <link rel="stylesheet" href="/assets/css/guide.css?v=2">
+  <link rel="stylesheet" href="/assets/css/chat.css?v=3" />
+  <script type="application/ld+json">${JSON.stringify(ldArticle(p, url))}</script>
+  <script type="application/ld+json">${JSON.stringify(ldFaq(p))}</script>
+  <script type="application/ld+json">${JSON.stringify(ldCrumb(p, url))}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/" aria-label="返回主页">
+        <span class="brand__logo" aria-hidden="true">ཨོཾ</span>
+        <span class="brand__text">
+          <strong>新都桥旅行</strong>
+          <small>藏地旅行定制</small>
+        </span>
+      </a>
+      <a class="guide__book" href="/#booking">预订 / 咨询</a>
+    </div>
+  </header>
+
+  <main class="guide">
+    <nav class="guide__crumb" aria-label="面包屑">
+      <a href="/">新都桥旅行</a> › <span>旅行指南</span>
+    </nav>
+
+    <h1>${p.h1}</h1>
+    <p class="guide__lede">${p.lede}</p>
+
+${p.sections.map((s) => `    <h2>${s.h2}</h2>\n    ${s.html}`).join("\n\n")}
+
+    <h2>常见问题</h2>
+    <dl class="guide__faq">
+${p.faq.map(([q, a]) => `      <dt>${q}</dt>\n      <dd>${a}</dd>`).join("\n")}
+    </dl>
+
+    <aside class="guide__cta">
+      <h2>住在新都桥</h2>
+      <p>${CTX.hotel}，2023 年开业，36 间客房（双床 / 大床 / 家庭房 / 观景房），全屋智能、中央地暖、房间配供氧设备，住店含免费早餐。位于国道 318 旁摄影天堂小镇，距贡嘎山观景台 2.4 公里。</p>
+      <p class="guide__cta-links">
+        <a href="${CTX.ctrip}" target="_blank" rel="noopener noreferrer">携程预订</a>
+        <a href="${CTX.trip}" target="_blank" rel="noopener noreferrer">Trip.com</a>
+        <a href="${CTX.whatsapp}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="/guide/where-to-stay.html">住宿怎么选 ›</a>
+      </p>
+    </aside>
+
+    <nav class="guide__more" aria-label="更多攻略">
+      <h2>继续看</h2>
+      <ul>
+            ${nav}
+      </ul>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer__copyright">© <span id="year"></span> 新都桥旅行. 保留所有权利。</p>
+    </div>
+  </footer>
+  <script src="/assets/js/travel-assistant.js?v=4" defer></script>
+  <script defer src="https://stats.yongli.wang/script.js" data-website-id="345b3488-3ef8-46df-80ab-b1b8038acaa6"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+`;
+}
+
+fs.mkdirSync(OUT, { recursive: true });
+for (const p of pages) {
+  fs.writeFileSync(path.join(OUT, `${p.slug}.html`), render(p, pages), "utf8");
+  console.log(`guide/${p.slug}.html`);
+}
+
+// 指南首页：给面包屑一个真实落脚点，也给 AI 一份目录
+const indexHtml = `<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>新都桥旅行指南 · 路线、海拔、季节、住宿与行程</title>
+  <meta name="description" content="新都桥旅行指南：成都到新都桥怎么走、海拔与高反、几月去最好、住哪里、3天行程。全部基于实地距离与海拔数据。">
+  <link rel="canonical" href="${BASE}/guide/" />
+  <link rel="alternate" hreflang="zh-CN" href="${BASE}/guide/" />
+  <link rel="alternate" hreflang="x-default" href="${BASE}/guide/" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=6">
+  <link rel="stylesheet" href="/assets/css/guide.css?v=2">
+  <script type="application/ld+json">${JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "新都桥旅行指南",
+    inLanguage: "zh-CN",
+    url: BASE + "/guide/",
+    hasPart: pages.map((p) => ({
+      "@type": "Article",
+      headline: p.h1,
+      url: `${BASE}/guide/${p.slug}.html`,
+    })),
+  })}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/" aria-label="返回主页">
+        <span class="brand__logo" aria-hidden="true">ཨོཾ</span>
+        <span class="brand__text">
+          <strong>新都桥旅行</strong>
+          <small>藏地旅行定制</small>
+        </span>
+      </a>
+      <a class="guide__book" href="/#booking">预订 / 咨询</a>
+    </div>
+  </header>
+  <main class="guide">
+    <h1>新都桥旅行指南</h1>
+    <p class="guide__lede">五篇讲清楚一件事：<strong>怎么到新都桥、会不会高反、几月去、住哪里、三天怎么玩</strong>。距离和海拔都按实地数据写，不写“大概”“左右”。</p>
+    <ul class="guide__more-list">
+${pages.map((p) => `      <li><a href="/guide/${p.slug}.html"><strong>${p.h1}</strong></a><br><span>${p.description}</span></li>`).join("\n")}
+    </ul>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer__copyright">© <span id="year"></span> 新都桥旅行. 保留所有权利。</p>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
+`;
+fs.writeFileSync(path.join(OUT, "index.html"), indexHtml, "utf8");
+console.log("guide/index.html");
+console.log(`共 ${pages.length + 1} 页`);

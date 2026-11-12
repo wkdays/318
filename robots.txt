@@ -1,46 +1,68 @@
 # 新都桥旅行网站 robots.txt
 # 网站: https://318.yongli.wang
-# 最后更新: 2026-05-18
+# 最后更新: 2026-11-12
 
 # 允许所有搜索引擎爬虫
 User-agent: *
 Allow: /
-Crawl-delay: 1
 
-# AI 训练爬虫 — 禁止抓取用于训练
-User-agent: GPTBot
-Disallow: /
+# AI 搜索/引用爬虫 — 明确放行（被 AI 答案引用靠它们）
+User-agent: OAI-SearchBot
+Allow: /
 
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-# 允许 AI 搜索/引用爬虫（用于在 AI 回答中被引用）
 User-agent: ChatGPT-User
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
 User-agent: Claude-Web
 Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+# 字节系（豆包 / 头条 / 抖音 的内容索引）
+User-agent: Bytespider
+Allow: /
+
+# 训练爬虫 — 允许抓取：小站被模型记住比"防训练"更划算
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# 只训练不引用的爬虫，仍然拒绝
+User-agent: CCBot
+Disallow: /
 
 # 搜索引擎
 User-agent: Googlebot
 Allow: /
-Crawl-delay: 1
 
 User-agent: Bingbot
 Allow: /
-Crawl-delay: 2
 
 User-agent: Baiduspider
 Allow: /
-Crawl-delay: 2
 
-# 禁止恶意爬虫
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+# 禁止纯采集型爬虫
 User-agent: AhrefsBot
 Disallow: /
 
@@ -52,4 +74,3 @@ Disallow: /
 
 # 网站地图
 Sitemap: https://318.yongli.wang/sitemap.xml
-Host: 318.yongli.wang
