@@ -4,7 +4,7 @@
   left: clamp(0.4rem, 1.5vw, 1rem);
   bottom: 0;
   z-index: 60;
-  width: clamp(92px, 9.5vw, 132px);
+  width: clamp(64px, 6.2vw, 88px);
   pointer-events: auto;
   -webkit-tap-highlight-color: transparent;
 }
@@ -64,7 +64,7 @@
 
 @media (max-width: 560px) {
   .mastiff {
-    width: 84px;
+    width: 58px;
   }
 }
 
