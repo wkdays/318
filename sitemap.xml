@@ -8,48 +8,32 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/"/>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://318.yongli.wang/assets/images/logo.svg</image:loc>
-      <image:title>新都桥旅行Logo</image:title>
-      <image:caption>新都桥旅行网站Logo</image:caption>
+      <image:loc>https://318.yongli.wang/assets/images/richu.jpg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://318.yongli.wang/assets/images/tagong01.jpg</image:loc>
-      <image:title>塔公草原日出</image:title>
-      <image:caption>新都桥塔公草原日出美景</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://318.yongli.wang/assets/images/jiagenba.jpg</image:loc>
-      <image:title>新都桥木雅藏寨</image:title>
-      <image:caption>新都桥木雅藏寨人文景观</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://318.yongli.wang/assets/images/yalxueshan.jpg</image:loc>
-      <image:title>木雅圣地雅拉雪山</image:title>
-      <image:caption>木雅圣地雅拉雪山雪线景观</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://318.yongli.wang/assets/images/hotel0.png</image:loc>
-      <image:title>柏曼酒店新都桥摄影天堂小镇</image:title>
-      <image:caption>柏曼酒店（康定新都桥摄影天堂小镇店）外观与山景</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://318.yongli.wang/assets/images/room01.png</image:loc>
-      <image:title>酒店大堂与藏式元素设计</image:title>
-      <image:caption>酒店大堂与藏式元素融合设计</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://318.yongli.wang/assets/images/room02.png</image:loc>
-      <image:title>酒店周边贡嘎雪山及星空营地</image:title>
-      <image:caption>酒店周边贡嘎雪山与星空营地</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://318.yongli.wang/assets/images/room03.png</image:loc>
-      <image:title>酒店客房内景带有观景落地窗</image:title>
-      <image:caption>酒店客房内景，观景落地窗</image:caption>
     </image:image>
   </url>
 
@@ -86,42 +70,116 @@
     <priority>0.5</priority>
   </url>
 
-  <!-- 旅行指南目录 -->
+  <!-- 旅行指南目录（中 / 英） -->
   <url>
     <loc>https://318.yongli.wang/guide/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://318.yongli.wang/en/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/"/>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- 旅行指南正文 -->
+  <!-- 旅行指南正文（中文） -->
   <url>
     <loc>https://318.yongli.wang/guide/chengdu-to-xinduqiao.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/chengdu-to-xinduqiao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/chengdu-to-xinduqiao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/chengdu-to-xinduqiao.html"/>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://318.yongli.wang/guide/altitude-sickness.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/altitude-sickness.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/altitude-sickness.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/altitude-sickness.html"/>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://318.yongli.wang/guide/best-time-to-visit.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/best-time-to-visit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/best-time-to-visit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/best-time-to-visit.html"/>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://318.yongli.wang/guide/where-to-stay.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/where-to-stay.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/where-to-stay.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/where-to-stay.html"/>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://318.yongli.wang/guide/3-day-itinerary.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/3-day-itinerary.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/3-day-itinerary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/3-day-itinerary.html"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 旅行指南正文（英文） -->
+  <url>
+    <loc>https://318.yongli.wang/en/guide/chengdu-to-xinduqiao.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/chengdu-to-xinduqiao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/chengdu-to-xinduqiao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/chengdu-to-xinduqiao.html"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://318.yongli.wang/en/guide/altitude-sickness.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/altitude-sickness.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/altitude-sickness.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/altitude-sickness.html"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://318.yongli.wang/en/guide/best-time-to-visit.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/best-time-to-visit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/best-time-to-visit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/best-time-to-visit.html"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://318.yongli.wang/en/guide/where-to-stay.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/where-to-stay.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/where-to-stay.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/where-to-stay.html"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://318.yongli.wang/en/guide/3-day-itinerary.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/3-day-itinerary.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/3-day-itinerary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/3-day-itinerary.html"/>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

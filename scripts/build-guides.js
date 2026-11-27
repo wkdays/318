@@ -6,13 +6,18 @@ const path = require("path");
 const root = path.join(__dirname, "..");
 const BASE = "https://318.yongli.wang";
 const OUT = path.join(root, "guide");
+const OUT_EN = path.join(root, "en", "guide");
+const OG_IMAGE = `${BASE}/assets/images/richu.jpg`;
 
 const CTX = {
   hotel: "柏曼酒店（康定新都桥摄影天堂小镇店）",
+  hotelEn: "Borrman Hotel (Kangding Xinduqiao Photography Paradise Town)",
   address: "四川省甘孜州康定市新都桥镇摄影天堂小镇4号地11幢",
+  addressEn: "Building 11, Plot 4, Photography Paradise Town, Xinduqiao, Kangding, Garze, Sichuan",
   ctrip: "https://hotels.ctrip.com/hotels/detail/?cityEnName=Kangding&cityId=4130&hotelId=112266802",
   trip: "https://www.trip.com/hotels/detail/?hotelId=112266802&locale=en-XX&curr=USD",
   whatsapp: "https://wa.me/8618683806636",
+  zalo: "https://zalo.me/84384331417",
 };
 
 const pages = [
@@ -276,23 +281,277 @@ const pages = [
   },
 ];
 
+const pagesEn = [
+  {
+    slug: "chengdu-to-xinduqiao",
+    title: "How to Get from Chengdu to Xinduqiao (Route, Buses, Time & Altitude, 2026)",
+    description: "Chengdu to Xinduqiao is about 330 km (5–7 hours by road) via Kangding and Zheduo Pass (4,298 m). Covers buses, shared rides, foreign licence rules, permits and winter road tips.",
+    h1: "How to Get from Chengdu to Xinduqiao",
+    lede: "Xinduqiao is about <strong>330 km</strong> west of Chengdu on National Highway 318 (G318), taking <strong>5–7 hours by road</strong> via the Yakang Expressway to Kangding and over Zheduo Pass (4,298 m). Leave Chengdu before 07:00 so you arrive before dark.",
+    sections: [
+      {
+        h2: "Do foreign travellers need a Tibet Travel Permit?",
+        html: `<p><strong>No Tibet Travel Permit is ordinarily required for Xinduqiao.</strong> Xinduqiao sits in Garze Tibetan Autonomous Prefecture, <strong>Sichuan Province</strong> — not the Tibet Autonomous Region (TAR). That said, local access rules for specific outlying valleys can change, so re-check before heading beyond the main G318 corridor.</p>`,
+      },
+      {
+        h2: "Road route: Chengdu → Kangding → Zheduo Pass → Xinduqiao",
+        html: `<ol>
+          <li><strong>Chengdu → Kangding</strong>: via Yakang Expressway, about 4 hours. Stop at Ya'an or Luding service areas.</li>
+          <li><strong>Kangding → Zheduo Pass</strong>: about 30 km of mountain switchbacks, roughly 1 hour. The pass reaches <strong>4,298 m</strong>, the highest point on the drive.</li>
+          <li><strong>Zheduo Pass → Xinduqiao</strong>: 43 km downhill, about 1 hour, dropping to <strong>3,300 m</strong>.</li>
+        </ol>
+        <p>The highway is paved but winding with heavy trucks. Fog and snow on Zheduo Pass are common after dark — avoid crossing at night.</p>`,
+      },
+      {
+        h2: "Getting there without driving (foreign visitors)",
+        html: `<p>International driving permits (IDPs) are not valid in mainland China; self-driving requires a Chinese driving licence or temporary driving permit. Most foreign visitors use one of these options:</p>
+        <ul>
+          <li><strong>Intercity bus + local transfer</strong>: Long-distance buses run from Chengdu (such as Xinnanmen or Shiyangchang stations) to Kangding (~7 hours). Buses from Kangding to Xinduqiao are infrequent and rarely run in the afternoon — plan an overnight in Kangding or confirm schedules in advance.</li>
+          <li><strong>Shared minivan or private driver</strong>: Shared vans depart from near Kangding bus station toward Xinduqiao and Tagong once full. For families or photographers stopping along the way, arranging a licensed local driver from Chengdu or Kangding is the smoothest option.</li>
+          <li><strong>Flights</strong>: Kangding Airport (4,280 m) has flights from Chengdu, followed by a 1-hour drive to Xinduqiao, but landing directly above 4,200 m sharply raises altitude-sickness risk and is not recommended for first-time highland visitors.</li>
+        </ul>`,
+      },
+      {
+        h2: "Winter and monsoon road conditions",
+        html: `<ul>
+          <li><strong>November – March</strong>: Snow and black ice on Zheduo Pass can trigger temporary traffic controls. Check same-day road updates and travel in daylight.</li>
+          <li><strong>June – August</strong>: Afternoon thunderstorms and mountain cloud cover are frequent; drive in the morning when possible and keep half a day of schedule buffer.</li>
+        </ul>`,
+      },
+      {
+        h2: "Altitude note on arrival",
+        html: `<p>Climbing from 500 m (Chengdu) over 4,298 m (Zheduo Pass) in one day is where most people feel mild symptoms. Avoid running at the pass, skip alcohol and hot showers on your first night in Xinduqiao, and rest early. In-room oxygen equipment can ease indoor discomfort, but it is not a medical treatment.</p>`,
+      },
+    ],
+    faq: [
+      ["How long is the drive from Chengdu to Xinduqiao?", "About 330 km and 5–7 hours in normal conditions: roughly 4 hours to Kangding on the Yakang Expressway, then 2 hours over Zheduo Pass to Xinduqiao."],
+      ["Can foreigners visit Xinduqiao without a Tibet permit?", "Yes. Xinduqiao is in Garze Prefecture, Sichuan Province (not the Tibet Autonomous Region), so a Tibet Travel Permit is not ordinarily required."],
+      ["Is there a high-speed train to Xinduqiao?", "No direct railway reaches Kangding or Xinduqiao yet. Travel by road from Chengdu via Kangding."],
+    ],
+  },
+  {
+    slug: "altitude-sickness",
+    title: "Xinduqiao Altitude & Altitude Sickness: Elevations, Tips & When to Descend",
+    description: "Xinduqiao sits at 3,300 m, with Zheduo Pass at 4,298 m and Kangding at 2,560 m. Learn key elevations, first-night precautions, what room oxygen can and cannot do, and descent warning signs.",
+    h1: "Xinduqiao Altitude & Altitude Sickness Guide",
+    lede: "Xinduqiao town sits at about <strong>3,300 m</strong> — lower than Lhasa (3,650 m), but high enough that many visitors feel a mild headache or light sleep on the first night. Severe illness is uncommon, yet knowing when to descend to Kangding (2,560 m) is essential.",
+    sections: [
+      {
+        h2: "Elevations along the route",
+        html: `<table>
+          <thead><tr><th>Place</th><th>Elevation</th></tr></thead>
+          <tbody>
+            <tr><td>Chengdu</td><td>~500 m</td></tr>
+            <tr><td>Kangding city</td><td>~2,560 m (nearest lower-altitude town &amp; hospital)</td></tr>
+            <tr><td>Xinduqiao town</td><td>~3,300 m</td></tr>
+            <tr><td>Mount Gongga Viewpoint</td><td>3,500 m</td></tr>
+            <tr><td>Gunong Village</td><td>3,600 m</td></tr>
+            <tr><td>Tagong Grassland</td><td>3,700 m</td></tr>
+            <tr><td>Yuzixi</td><td>4,200 m</td></tr>
+            <tr><td>Zheduo Pass</td><td>4,298 m</td></tr>
+            <tr><td>Zimei Pass</td><td>4,500 m</td></tr>
+          </tbody>
+        </table>`,
+      },
+      {
+        h2: "Common mild symptoms & first-night habits",
+        html: `<p>Mild headache, lightheadedness, disrupted sleep, reduced appetite or mild nausea typically appear 6–12 hours after arrival and ease over 1–2 days.</p>
+        <ul>
+          <li>Slow down on arrival, drink water and avoid heavy exertion.</li>
+          <li>On night one, skip hot showers, alcohol and late nights — these commonly worsen mild symptoms.</li>
+          <li>Stay warm; catching a cold slows acclimatisation significantly.</li>
+          <li>If you are travelling with older relatives or children, consider staging one acclimatisation night in Kangding (2,560 m) first.</li>
+        </ul>`,
+      },
+      {
+        h2: "What in-room oxygen equipment actually does",
+        html: `<p>Hotel oxygen equipment raises indoor oxygen availability and can ease nighttime breathlessness or restless sleep, <strong>but it does not prevent or cure altitude sickness</strong>. It is a comfort amenity, never a substitute for gradual ascent, rest or medical care.</p>`,
+      },
+      {
+        h2: "Warning signs: descend immediately and seek medical care",
+        html: `<ul>
+          <li>Shortness of breath even while resting</li>
+          <li>Confusion, loss of balance, stumbling or slurred speech</li>
+          <li>Persistent vomiting or severe headache that does not ease</li>
+          <li>Coughing up pink or frothy sputum</li>
+        </ul>
+        <p>If any of these appear, <strong>descend immediately to Kangding (~2,560 m, about 2 hours by road)</strong> and see a doctor. Do not try to wait out worsening symptoms overnight. Emergency numbers in China: 120 (ambulance), 110 (police).</p>`,
+      },
+      {
+        h2: "Note",
+        html: `<p>This guide is practical travel information, not medical advice. Travellers with heart or lung conditions, uncontrolled blood pressure, severe anaemia, pregnancy or active respiratory infections should consult a physician before travelling above 3,000 m.</p>`,
+      },
+    ],
+    faq: [
+      ["How high is Xinduqiao?", "Xinduqiao town is roughly 3,300 m. Nearby Zheduo Pass is 4,298 m, Tagong Grassland is 3,700 m and Yuzixi is 4,200 m."],
+      ["Does hotel room oxygen cure altitude sickness?", "No. In-room oxygen only eases indoor oxygen discomfort. If symptoms worsen, rest, descend to lower altitude and seek medical care."],
+      ["Where is the nearest lower-altitude descent point?", "Kangding city (~2,560 m), roughly 2 hours by road from Xinduqiao, has hospitals and pharmacies."],
+    ],
+  },
+  {
+    slug: "best-time-to-visit",
+    title: "Best Time to Visit Xinduqiao: Month-by-Month Weather, Autumn & Snow Peaks",
+    description: "The best window for Xinduqiao is mid-September to early November (golden poplars and clearer snow peaks), followed by March–May for fewer crowds. Honest month-by-month weather trade-offs.",
+    h1: "Best Time to Visit Xinduqiao",
+    lede: "For the classic golden poplars and clearest Mount Gongga odds, visit between <strong>mid-September and early November</strong> (peak colour is usually mid-to-late October). For quieter roads and crisp snow lines, <strong>March to May</strong> works well — though grasslands are still dry.",
+    sections: [
+      {
+        h2: "Month-by-month overview",
+        html: `<table>
+          <thead><tr><th>Months</th><th>What to expect</th><th>Trade-offs</th></tr></thead>
+          <tbody>
+            <tr><td>March – May</td><td>Fewer visitors, low snow line, crisp mountain outlines</td><td>Grass is not green yet; windy with sharp day/night temperature swings</td></tr>
+            <tr><td>June</td><td>Greening valleys and wildflowers</td><td>Cloud cover builds as the rainy season starts</td></tr>
+            <tr><td>July – August</td><td>Greenest grasslands and lively summer pastures</td><td>Monsoon season: frequent afternoon storms, cloud-hidden peaks and wet roads</td></tr>
+            <tr><td>September – October</td><td><strong>Peak autumn</strong>: golden foliage, clearer skies and snow peaks</td><td>Chinese National Day (Oct 1–7) is crowded and pricey; mid-to-late October is best</td></tr>
+            <tr><td>November</td><td>Late autumn calm and thinner crowds</td><td>Freezing nights; early ice on Zheduo Pass</td></tr>
+            <tr><td>December – February</td><td>Snowscapes and very quiet towns</td><td>Cold nights; Zheduo Pass can face snow/ice controls</td></tr>
+          </tbody>
+        </table>`,
+      },
+      {
+        h2: "Best light of the day & realistic Gongga odds",
+        html: `<p>The hour after sunrise and the hour before sunset bring low raking light across the Ten-Mile Photography Corridor. Midday light is harsh and better spent driving between valleys. Seeing Mount Gongga (Minya Konka) depends on cloud cover, not luck alone — allowing two nights noticeably improves your odds.</p>`,
+      },
+      {
+        h2: "What to pack",
+        html: `<ul>
+          <li><strong>Year-round</strong>: SPF50+ sunscreen, sunglasses and a sun hat — UV at 3,300 m is intense.</li>
+          <li><strong>Autumn &amp; spring</strong>: Windproof shell + fleece + thermal base layer; mornings and evenings drop near 0°C.</li>
+          <li><strong>Summer (Jun–Aug)</strong>: Waterproof jacket, grippy shoes and rain protection for cameras.</li>
+          <li><strong>Winter (Nov–Feb)</strong>: Down jacket, gloves and warm hat; verify pass road conditions daily.</li>
+        </ul>`,
+      },
+    ],
+    faq: [
+      ["When is autumn peak in Xinduqiao?", "Mid-September through early November, peaking in mid-to-late October. Avoid Oct 1–7 (Chinese National Day holiday) if you can; crowds drop sharply after Oct 8."],
+      ["Is July or August good for Mount Gongga views?", "Grasslands are at their greenest, but it is the rainy season with heavy afternoon clouds that frequently hide the peaks."],
+      ["Can you visit Xinduqiao in winter?", "Yes, with very few tourists and stark snowy scenery, provided you dress for freezing nights and check Zheduo Pass snow controls before travelling."],
+    ],
+  },
+  {
+    slug: "where-to-stay",
+    title: "Where to Stay in Xinduqiao: Areas, Hotel Checklist & Foreign Guest Info",
+    description: "Compare Xinduqiao's three stay areas, what matters at 3,300 m (floor heating, oxygen equipment, breakfast, foreign passport check-in), and details for Borrman Hotel Xinduqiao.",
+    h1: "Where to Stay in Xinduqiao",
+    lede: "Xinduqiao is an open road-and-valley corridor rather than a single gated attraction. Choose your base by priority: <strong>stay in town for food and easy access in every direction</strong>, along the Photography Corridor for dawn shots, or toward Tagong for grassland proximity.",
+    sections: [
+      {
+        h2: "Comparing the three areas",
+        html: `<table>
+          <thead><tr><th>Area</th><th>Best for</th><th>Trade-off</th></tr></thead>
+          <tbody>
+            <tr><td>Xinduqiao town (Photography Paradise Town)</td><td>Restaurants, Dicos, groceries, fuel and balanced drives in all directions</td><td>Less isolated than roadside countryside guesthouses</td></tr>
+            <tr><td>Ten-Mile Photography Corridor</td><td>Stepping straight out for sunrise and sunset light</td><td>Need to drive back to town for most meals</td></tr>
+            <tr><td>Tagong direction</td><td>Closer to Tagong Grassland and Yala Snow Mountain</td><td>Higher elevation (~3,700 m) and fewer dining options</td></tr>
+          </tbody>
+        </table>`,
+      },
+      {
+        h2: "What to check before booking at 3,300 m",
+        html: `<ul>
+          <li><strong>Foreign passport acceptance</strong>: Confirm the property handles standard police registration for international guests.</li>
+          <li><strong>Central floor heating</strong>: Nights are cold from October to April; floor heating is far more reliable than air conditioning at high altitude.</li>
+          <li><strong>In-room oxygen equipment</strong>: Helpful for easing indoor discomfort on night one (note: not a medical treatment).</li>
+          <li><strong>Included breakfast</strong>: Early morning dining options in town are limited, so hotel breakfast saves time before sunrise or departure.</li>
+        </ul>`,
+      },
+      {
+        h2: "Borrman Hotel (Kangding Xinduqiao Photography Paradise Town)",
+        html: `<ul>
+          <li><strong>Opened</strong>: 2023 · <strong>36 rooms</strong> (Twin / King / Family / View rooms)</li>
+          <li><strong>Amenities</strong>: Smart-room controls, central floor heating, in-room oxygen equipment, air purification, free Wi-Fi</li>
+          <li><strong>Breakfast</strong>: Free breakfast included for hotel guests (served in the hotel restaurant)</li>
+          <li><strong>Views &amp; location</strong>: Beside National Highway 318 — mountain views in front, lake and meadow behind, distant Mount Gongga views; 2.4 km (10 min drive) to Mount Gongga Viewpoint; Dicos and local Tibetan restaurants nearby</li>
+          <li><strong>Foreign guests</strong>: Welcome with standard passport check-in registration</li>
+          <li><strong>Address</strong>: ${CTX.addressEn}</li>
+          <li><strong>Phone</strong>: +86 836 282 5333 / +86 177 3896 4860 / +86 183 8367 1221</li>
+        </ul>
+        <p>Live rates, availability and cancellation terms vary by date and room type — always check the booking page directly.</p>`,
+      },
+      {
+        h2: "How to book or ask in English / Vietnamese",
+        html: `<ul>
+          <li><strong>Book online (international cards)</strong>: <a href="${CTX.trip}" target="_blank" rel="noopener noreferrer" data-umami-event="click-trip">Trip.com (Hotel ID 112266802)</a></li>
+          <li><strong>Pre-trip questions</strong>: <a href="${CTX.whatsapp}" target="_blank" rel="noopener noreferrer" data-umami-event="click-whatsapp">WhatsApp (+86 186 8380 6636)</a> · <a href="${CTX.zalo}" target="_blank" rel="noopener noreferrer" data-umami-event="click-zalo">Zalo (+84 384 331 417)</a> · WeChat: <strong>un_mattina</strong></li>
+        </ul>`,
+      },
+    ],
+    faq: [
+      ["Can foreign passport holders stay in Xinduqiao?", "Yes. Hotels accepting international guests complete standard passport registration at check-in. You can message us ahead of arrival if you want to confirm your travel dates and document type."],
+      ["What amenities matter most in a Xinduqiao hotel?", "Central floor heating, in-room oxygen equipment, reliable hot water, included breakfast and clear road access."],
+      ["Should I book in advance?", "Advance booking is strongly recommended for mid-September to early November (especially Oct 1–7) and May holidays; view and family rooms fill first."],
+    ],
+  },
+  {
+    slug: "3-day-itinerary",
+    title: "3-Day Xinduqiao Itinerary: Distances, Drive Times & Elevations",
+    description: "A realistic 3-day Xinduqiao and Western Sichuan itinerary covering Chengdu to Xinduqiao, Jiagenba, Tagong Grassland, Yala Snow Mountain and sunrise viewpoints with verified distances and elevations.",
+    h1: "3-Day Xinduqiao Itinerary",
+    lede: "Three days is the sweet spot: <strong>Day 1 travel in and acclimatise, Day 2 explore Jiagenba and Tagong, Day 3 catch sunrise and return in daylight</strong>. Xinduqiao works best as a base for the surrounding valleys rather than a standalone sight.",
+    sections: [
+      {
+        h2: "Day 1: Chengdu → Kangding → Zheduo Pass → Xinduqiao",
+        html: `<p>About <strong>330 km / 5–7 hours</strong>. Leave Chengdu early, stop in Kangding (2,560 m) for lunch, water and snacks, cross Zheduo Pass (4,298 m) in the afternoon and check into Xinduqiao (3,300 m) before sunset.</p>
+        <p><strong>Keep night one simple</strong>: eat a warm meal, skip alcohol and hot showers, and go to sleep early so your body adjusts.</p>`,
+      },
+      {
+        h2: "Day 2: Jiagenba Valley + Tagong Grassland + Yala Snow Mountain",
+        html: `<ul>
+          <li><strong>Morning</strong>: Drive toward Jiagenba (41 km / ~50 min / 3,721 m) for Tibetan villages, streams and softer morning light.</li>
+          <li><strong>Midday</strong>: Return to Xinduqiao town for lunch (local Tibetan food or Dicos Xinduqiao, open 08:00–22:00).</li>
+          <li><strong>Afternoon</strong>: Head to Tagong Grassland (33 km / 45 min / 3,700 m), Tagong Temple (34 km / 50 min) and viewpoints for Yala Snow Mountain (30 km / 45 min; 5,820 m peak).</li>
+        </ul>
+        <p>Tagong is 400 m higher than Xinduqiao and noticeably windier — pack a windproof layer.</p>`,
+      },
+      {
+        h2: "Day 3: Sunrise Viewpoint → Breakfast → Return via Kangding",
+        html: `<ul>
+          <li><strong>Mount Gongga Viewpoint</strong>: 2.4 km / 10 min / 3,500 m — easiest option if short on time.</li>
+          <li><strong>Gunong Village</strong>: 45 km / 1 hr / 3,600 m — quiet Tibetan village and valley ridges.</li>
+          <li><strong>Yuzixi</strong>: 40 km / 1 hr / 4,200 m — panoramic sunrise and stargazing ridge; rough final unpaved stretch, avoid after heavy rain or snow.</li>
+        </ul>
+        <p>Return to the hotel for free breakfast before checkout, and allow 6+ hours so you cross Zheduo Pass in daylight.</p>`,
+      },
+      {
+        h2: "Three daily reminders",
+        html: `<ul>
+          <li><strong>Fuel &amp; supplies</strong>: Fill up in Xinduqiao town before heading toward Tagong or Yuzixi.</li>
+          <li><strong>Sunrise/sunset</strong>: Arrive 30–40 minutes before sunrise (roughly 07:00–07:40 depending on season).</li>
+          <li><strong>High passes</strong>: Yuzixi (4,200 m) and Zimei Pass (4,500 m) are much higher than town — walk slowly and descend if you feel unwell.</li>
+        </ul>`,
+      },
+    ],
+    faq: [
+      ["How many days do I need in Xinduqiao?", "Three days (two nights) is ideal: one day in, one full day for Jiagenba and Tagong, and a sunrise before heading out. Two nights also doubles your odds of clear Mount Gongga skies."],
+      ["What are the best nearby spots around Xinduqiao?", "Tagong Grassland and Tagong Temple (33–34 km), Yala Snow Mountain viewpoints (30 km), Jiagenba (41 km), Gunong Village (45 km), Yuzixi (40 km) and Mount Gongga Viewpoint (2.4 km)."],
+      ["Can I extend this route toward Litang or Yunnan?", "Yes. Many independent travellers continue west on G318 from Xinduqiao toward Yajiang, Litang and Daocheng Yading, or south into Yunnan."],
+    ],
+  },
+];
+
 function esc(s) {
   return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 }
 
-function ldArticle(p, url) {
+function ldArticle(p, url, isEn) {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: p.h1,
     description: p.description,
-    inLanguage: "zh-CN",
+    inLanguage: isEn ? "en" : "zh-CN",
+    image: OG_IMAGE,
     mainEntityOfPage: url,
-    author: { "@type": "Organization", name: "新都桥旅行", url: BASE + "/" },
-    publisher: { "@type": "Organization", name: "新都桥旅行", url: BASE + "/" },
-    about: { "@type": "Place", name: "新都桥", address: "四川省甘孜州康定市新都桥镇" },
+    author: { "@type": "Organization", name: isEn ? "Xinduqiao Travel" : "新都桥旅行", url: isEn ? BASE + "/en/" : BASE + "/" },
+    publisher: { "@type": "Organization", name: isEn ? "Xinduqiao Travel" : "新都桥旅行", url: isEn ? BASE + "/en/" : BASE + "/" },
+    about: {
+      "@type": "Place",
+      name: isEn ? "Xinduqiao" : "新都桥",
+      address: isEn ? "Xinduqiao, Kangding, Garze, Sichuan, China" : "四川省甘孜州康定市新都桥镇",
+    },
     datePublished: "2026-11-12",
-    dateModified: "2026-11-12",
+    dateModified: "2026-11-27",
   };
 }
 
@@ -308,63 +567,99 @@ function ldFaq(p) {
   };
 }
 
-function ldCrumb(p, url) {
+function ldCrumb(p, url, isEn) {
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "新都桥旅行", item: BASE + "/" },
-      { "@type": "ListItem", position: 2, name: "旅行指南", item: BASE + "/guide/" },
+      { "@type": "ListItem", position: 1, name: isEn ? "Xinduqiao Travel" : "新都桥旅行", item: isEn ? BASE + "/en/" : BASE + "/" },
+      { "@type": "ListItem", position: 2, name: isEn ? "Travel Guides" : "旅行指南", item: isEn ? BASE + "/en/guide/" : BASE + "/guide/" },
       { "@type": "ListItem", position: 3, name: p.h1, item: url },
     ],
   };
 }
 
-function render(p, all) {
-  const url = `${BASE}/guide/${p.slug}.html`;
+function render(p, all, isEn = false) {
+  const zhUrl = `${BASE}/guide/${p.slug}.html`;
+  const enUrl = `${BASE}/en/guide/${p.slug}.html`;
+  const url = isEn ? enUrl : zhUrl;
+  const prefix = isEn ? "/en/guide" : "/guide";
+  const home = isEn ? "/en/" : "/";
   const nav = all
     .filter((x) => x.slug !== p.slug)
-    .map((x) => `<li><a href="/guide/${x.slug}.html">${x.h1}</a></li>`)
+    .map((x) => `<li><a href="${prefix}/${x.slug}.html">${x.h1}</a></li>`)
     .join("\n            ");
 
+  const ctaHtml = isEn
+    ? `<aside class="guide__cta">
+      <h2>Stay in Xinduqiao</h2>
+      <p>${CTX.hotelEn} — opened in 2023 beside National Highway 318 (2.4 km from Mount Gongga Viewpoint). 36 smart rooms (Twin / King / Family / View), central floor heating, in-room oxygen equipment and free breakfast included.</p>
+      <p class="guide__cta-links">
+        <a href="${CTX.trip}" target="_blank" rel="noopener noreferrer" data-umami-event="click-trip">Book on Trip.com</a>
+        <a href="${CTX.whatsapp}" target="_blank" rel="noopener noreferrer" data-umami-event="click-whatsapp">WhatsApp</a>
+        <a href="${CTX.zalo}" target="_blank" rel="noopener noreferrer" data-umami-event="click-zalo">Zalo</a>
+        <a href="/en/guide/where-to-stay.html">Where to stay ›</a>
+      </p>
+    </aside>`
+    : `<aside class="guide__cta">
+      <h2>住在新都桥</h2>
+      <p>${CTX.hotel}，2023 年开业，36 间客房（双床 / 大床 / 家庭房 / 观景房），全屋智能、中央地暖、房间配供氧设备，住店含免费早餐。位于国道 318 旁摄影天堂小镇，距贡嘎山观景台 2.4 公里。</p>
+      <p class="guide__cta-links">
+        <a href="${CTX.ctrip}" target="_blank" rel="noopener noreferrer" data-umami-event="click-ctrip">携程预订</a>
+        <a href="${CTX.trip}" target="_blank" rel="noopener noreferrer" data-umami-event="click-trip">Trip.com</a>
+        <a href="${CTX.whatsapp}" target="_blank" rel="noopener noreferrer" data-umami-event="click-whatsapp">WhatsApp</a>
+        <a href="/guide/where-to-stay.html">住宿怎么选 ›</a>
+      </p>
+    </aside>`;
+
   return `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="${isEn ? "en" : "zh-CN"}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${p.title}</title>
   <meta name="description" content="${p.description}">
   <link rel="canonical" href="${url}" />
-  <link rel="alternate" hreflang="zh-CN" href="${url}" />
-  <link rel="alternate" hreflang="x-default" href="${url}" />
+  <link rel="alternate" hreflang="zh-CN" href="${zhUrl}" />
+  <link rel="alternate" hreflang="en" href="${enUrl}" />
+  <link rel="alternate" hreflang="x-default" href="${zhUrl}" />
   <meta property="og:type" content="article" />
+  <meta property="og:locale" content="${isEn ? "en_US" : "zh_CN"}" />
   <meta property="og:title" content="${p.h1}" />
   <meta property="og:description" content="${p.description}" />
   <meta property="og:url" content="${url}" />
+  <meta property="og:image" content="${OG_IMAGE}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${p.h1}" />
+  <meta name="twitter:description" content="${p.description}" />
+  <meta name="twitter:image" content="${OG_IMAGE}" />
   <link rel="stylesheet" href="/assets/css/style.css?v=6">
   <link rel="stylesheet" href="/assets/css/guide.css?v=2">
   <link rel="stylesheet" href="/assets/css/chat.css?v=3" />
-  <script type="application/ld+json">${JSON.stringify(ldArticle(p, url))}</script>
+  <script type="application/ld+json">${JSON.stringify(ldArticle(p, url, isEn))}</script>
   <script type="application/ld+json">${JSON.stringify(ldFaq(p))}</script>
-  <script type="application/ld+json">${JSON.stringify(ldCrumb(p, url))}</script>
+  <script type="application/ld+json">${JSON.stringify(ldCrumb(p, url, isEn))}</script>
 </head>
 <body>
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="/" aria-label="返回主页">
+      <a class="brand" href="${home}" aria-label="${isEn ? "Back to home" : "返回主页"}">
         <span class="brand__logo" aria-hidden="true">ཨོཾ</span>
         <span class="brand__text">
-          <strong>新都桥旅行</strong>
-          <small>藏地旅行定制</small>
+          <strong>${isEn ? "Xinduqiao Travel" : "新都桥旅行"}</strong>
+          <small>${isEn ? "Highway 318 · Western Sichuan" : "藏地旅行指南"}</small>
         </span>
       </a>
-      <a class="guide__book" href="/#booking">预订 / 咨询</a>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <a class="language-toggle" href="${isEn ? `/guide/${p.slug}.html` : `/en/guide/${p.slug}.html`}" hreflang="${isEn ? "zh-CN" : "en"}" lang="${isEn ? "zh-CN" : "en"}">${isEn ? "中文" : "EN"}</a>
+        <a class="guide__book" href="${home}#booking">${isEn ? "Book / Contact" : "预订 / 咨询"}</a>
+      </div>
     </div>
   </header>
 
   <main class="guide">
-    <nav class="guide__crumb" aria-label="面包屑">
-      <a href="/">新都桥旅行</a> › <span>旅行指南</span>
+    <nav class="guide__crumb" aria-label="${isEn ? "Breadcrumb" : "面包屑"}">
+      <a href="${home}">${isEn ? "Xinduqiao Travel" : "新都桥旅行"}</a> › <a href="${prefix}/">${isEn ? "Travel Guides" : "旅行指南"}</a>
     </nav>
 
     <h1>${p.h1}</h1>
@@ -372,24 +667,15 @@ function render(p, all) {
 
 ${p.sections.map((s) => `    <h2>${s.h2}</h2>\n    ${s.html}`).join("\n\n")}
 
-    <h2>常见问题</h2>
+    <h2>${isEn ? "FAQ" : "常见问题"}</h2>
     <dl class="guide__faq">
 ${p.faq.map(([q, a]) => `      <dt>${q}</dt>\n      <dd>${a}</dd>`).join("\n")}
     </dl>
 
-    <aside class="guide__cta">
-      <h2>住在新都桥</h2>
-      <p>${CTX.hotel}，2023 年开业，36 间客房（双床 / 大床 / 家庭房 / 观景房），全屋智能、中央地暖、房间配供氧设备，住店含免费早餐。位于国道 318 旁摄影天堂小镇，距贡嘎山观景台 2.4 公里。</p>
-      <p class="guide__cta-links">
-        <a href="${CTX.ctrip}" target="_blank" rel="noopener noreferrer">携程预订</a>
-        <a href="${CTX.trip}" target="_blank" rel="noopener noreferrer">Trip.com</a>
-        <a href="${CTX.whatsapp}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        <a href="/guide/where-to-stay.html">住宿怎么选 ›</a>
-      </p>
-    </aside>
+    ${ctaHtml}
 
-    <nav class="guide__more" aria-label="更多攻略">
-      <h2>继续看</h2>
+    <nav class="guide__more" aria-label="${isEn ? "More guides" : "更多攻略"}">
+      <h2>${isEn ? "Read next" : "继续看"}</h2>
       <ul>
             ${nav}
       </ul>
@@ -398,7 +684,7 @@ ${p.faq.map(([q, a]) => `      <dt>${q}</dt>\n      <dd>${a}</dd>`).join("\n")}
 
   <footer class="site-footer">
     <div class="container">
-      <p class="footer__copyright">© <span id="year"></span> 新都桥旅行. 保留所有权利。</p>
+      <p class="footer__copyright">© <span id="year"></span> ${isEn ? "Xinduqiao Travel. All rights reserved." : "新都桥旅行. 保留所有权利。"}</p>
     </div>
   </footer>
   <script src="/assets/js/travel-assistant.js?v=4" defer></script>
@@ -409,67 +695,106 @@ ${p.faq.map(([q, a]) => `      <dt>${q}</dt>\n      <dd>${a}</dd>`).join("\n")}
 `;
 }
 
-fs.mkdirSync(OUT, { recursive: true });
-for (const p of pages) {
-  fs.writeFileSync(path.join(OUT, `${p.slug}.html`), render(p, pages), "utf8");
-  console.log(`guide/${p.slug}.html`);
-}
+function renderIndex(list, isEn = false) {
+  const zhUrl = `${BASE}/guide/`;
+  const enUrl = `${BASE}/en/guide/`;
+  const url = isEn ? enUrl : zhUrl;
+  const prefix = isEn ? "/en/guide" : "/guide";
+  const home = isEn ? "/en/" : "/";
+  const title = isEn
+    ? "Xinduqiao Travel Guides · Route, Altitude, Seasons, Stays & Itinerary"
+    : "新都桥旅行指南 · 路线、海拔、季节、住宿与行程";
+  const desc = isEn
+    ? "Practical English guides to Xinduqiao on Highway 318: getting there from Chengdu, altitude sickness, best months to visit, where to stay and a 3-day itinerary."
+    : "新都桥旅行指南：成都到新都桥怎么走、海拔与高反、几月去最好、住哪里、3天行程。全部基于实地距离与海拔数据。";
 
-// 指南首页：给面包屑一个真实落脚点，也给 AI 一份目录
-const indexHtml = `<!DOCTYPE html>
-<html lang="zh-CN">
+  return `<!DOCTYPE html>
+<html lang="${isEn ? "en" : "zh-CN"}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>新都桥旅行指南 · 路线、海拔、季节、住宿与行程</title>
-  <meta name="description" content="新都桥旅行指南：成都到新都桥怎么走、海拔与高反、几月去最好、住哪里、3天行程。全部基于实地距离与海拔数据。">
-  <link rel="canonical" href="${BASE}/guide/" />
-  <link rel="alternate" hreflang="zh-CN" href="${BASE}/guide/" />
-  <link rel="alternate" hreflang="x-default" href="${BASE}/guide/" />
+  <title>${title}</title>
+  <meta name="description" content="${desc}">
+  <link rel="canonical" href="${url}" />
+  <link rel="alternate" hreflang="zh-CN" href="${zhUrl}" />
+  <link rel="alternate" hreflang="en" href="${enUrl}" />
+  <link rel="alternate" hreflang="x-default" href="${zhUrl}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="${isEn ? "en_US" : "zh_CN"}" />
+  <meta property="og:title" content="${title}" />
+  <meta property="og:description" content="${desc}" />
+  <meta property="og:url" content="${url}" />
+  <meta property="og:image" content="${OG_IMAGE}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="${OG_IMAGE}" />
   <link rel="stylesheet" href="/assets/css/style.css?v=6">
   <link rel="stylesheet" href="/assets/css/guide.css?v=2">
+  <link rel="stylesheet" href="/assets/css/chat.css?v=3" />
   <script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "新都桥旅行指南",
-    inLanguage: "zh-CN",
-    url: BASE + "/guide/",
-    hasPart: pages.map((p) => ({
+    name: isEn ? "Xinduqiao Travel Guides" : "新都桥旅行指南",
+    inLanguage: isEn ? "en" : "zh-CN",
+    url,
+    hasPart: list.map((p) => ({
       "@type": "Article",
       headline: p.h1,
-      url: `${BASE}/guide/${p.slug}.html`,
+      url: `${BASE}${prefix}/${p.slug}.html`,
     })),
   })}</script>
 </head>
 <body>
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="/" aria-label="返回主页">
+      <a class="brand" href="${home}" aria-label="${isEn ? "Back to home" : "返回主页"}">
         <span class="brand__logo" aria-hidden="true">ཨོཾ</span>
         <span class="brand__text">
-          <strong>新都桥旅行</strong>
-          <small>藏地旅行定制</small>
+          <strong>${isEn ? "Xinduqiao Travel" : "新都桥旅行"}</strong>
+          <small>${isEn ? "Highway 318 · Western Sichuan" : "藏地旅行指南"}</small>
         </span>
       </a>
-      <a class="guide__book" href="/#booking">预订 / 咨询</a>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <a class="language-toggle" href="${isEn ? "/guide/" : "/en/guide/"}" hreflang="${isEn ? "zh-CN" : "en"}" lang="${isEn ? "zh-CN" : "en"}">${isEn ? "中文" : "EN"}</a>
+        <a class="guide__book" href="${home}#booking">${isEn ? "Book / Contact" : "预订 / 咨询"}</a>
+      </div>
     </div>
   </header>
   <main class="guide">
-    <h1>新都桥旅行指南</h1>
-    <p class="guide__lede">五篇讲清楚一件事：<strong>怎么到新都桥、会不会高反、几月去、住哪里、三天怎么玩</strong>。距离和海拔都按实地数据写，不写“大概”“左右”。</p>
+    <h1>${isEn ? "Xinduqiao Travel Guides" : "新都桥旅行指南"}</h1>
+    <p class="guide__lede">${isEn
+      ? "Five practical guides based on real local distances and elevations: <strong>how to reach Xinduqiao, altitude safety, best months, where to stay and a realistic 3-day itinerary</strong>."
+      : "五篇讲清楚一件事：<strong>怎么到新都桥、会不会高反、几月去、住哪里、三天怎么玩</strong>。距离和海拔都按实地数据写，不写“大概”“左右”。"}</p>
     <ul class="guide__more-list">
-${pages.map((p) => `      <li><a href="/guide/${p.slug}.html"><strong>${p.h1}</strong></a><br><span>${p.description}</span></li>`).join("\n")}
+${list.map((p) => `      <li><a href="${prefix}/${p.slug}.html"><strong>${p.h1}</strong></a><br><span>${p.description}</span></li>`).join("\n")}
     </ul>
   </main>
   <footer class="site-footer">
     <div class="container">
-      <p class="footer__copyright">© <span id="year"></span> 新都桥旅行. 保留所有权利。</p>
+      <p class="footer__copyright">© <span id="year"></span> ${isEn ? "Xinduqiao Travel. All rights reserved." : "新都桥旅行. 保留所有权利。"}</p>
     </div>
   </footer>
+  <script src="/assets/js/travel-assistant.js?v=4" defer></script>
+  <script defer src="https://stats.yongli.wang/script.js" data-website-id="345b3488-3ef8-46df-80ab-b1b8038acaa6"></script>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
 `;
-fs.writeFileSync(path.join(OUT, "index.html"), indexHtml, "utf8");
+}
+
+fs.mkdirSync(OUT, { recursive: true });
+fs.mkdirSync(OUT_EN, { recursive: true });
+
+for (const p of pages) {
+  fs.writeFileSync(path.join(OUT, `${p.slug}.html`), render(p, pages, false), "utf8");
+  console.log(`guide/${p.slug}.html`);
+}
+fs.writeFileSync(path.join(OUT, "index.html"), renderIndex(pages, false), "utf8");
 console.log("guide/index.html");
-console.log(`共 ${pages.length + 1} 页`);
+
+for (const p of pagesEn) {
+  fs.writeFileSync(path.join(OUT_EN, `${p.slug}.html`), render(p, pagesEn, true), "utf8");
+  console.log(`en/guide/${p.slug}.html`);
+}
+fs.writeFileSync(path.join(OUT_EN, "index.html"), renderIndex(pagesEn, true), "utf8");
+console.log("en/guide/index.html");
+console.log(`共 ${(pages.length + 1) * 2} 页（中英各 ${pages.length + 1} 页）`);
