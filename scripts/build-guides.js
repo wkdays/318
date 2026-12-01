@@ -528,6 +528,185 @@ const pagesEn = [
       ["Can I extend this route toward Litang or Yunnan?", "Yes. Many independent travellers continue west on G318 from Xinduqiao toward Yajiang, Litang and Daocheng Yading, or south into Yunnan."],
     ],
   },
+  {
+    slug: "tibet-permit-western-sichuan",
+    enOnly: true,
+    title: "Do Foreigners Need a Tibet Travel Permit for Xinduqiao & Western Sichuan? (2026)",
+    description: "No Tibet Travel Permit is ordinarily required for Xinduqiao, Kangding or Tagong — they are in Garze Prefecture, Sichuan Province, not the Tibet Autonomous Region. Clear rules and G318 boundary notes.",
+    h1: "Do Foreigners Need a Tibet Travel Permit for Xinduqiao & Western Sichuan?",
+    lede: "<strong>No Tibet Travel Permit is ordinarily required to visit Xinduqiao.</strong> Xinduqiao, Kangding and Tagong are located in Garze (Ganzi) Tibetan Autonomous Prefecture inside <strong>Sichuan Province</strong> — culturally part of the Kham Tibetan region, but administratively separate from the Tibet Autonomous Region (TAR).",
+    sections: [
+      {
+        h2: "Western Sichuan (Garze) vs. Tibet Autonomous Region (TAR)",
+        html: `<table>
+          <thead><tr><th>Detail</th><th>Xinduqiao &amp; Western Sichuan (G318 east)</th><th>Tibet Autonomous Region (Lhasa / TAR)</th></tr></thead>
+          <tbody>
+            <tr><td>Province / Region</td><td>Garze Tibetan Autonomous Prefecture, Sichuan Province</td><td>Tibet Autonomous Region (TAR)</td></tr>
+            <tr><td>Tibet Travel Permit</td><td><strong>Not ordinarily required</strong></td><td>Required (arranged via a licensed agency)</td></tr>
+            <tr><td>Independent travel</td><td>Yes — independent visits to Kangding, Xinduqiao and Tagong are common</td><td>Guided itinerary required for foreign passport holders</td></tr>
+            <tr><td>Entry requirement</td><td>Standard Chinese visa or eligible visa-free / transit entry</td><td>Chinese visa + Tibet Travel Permit (and additional permits for border areas)</td></tr>
+          </tbody>
+        </table>`,
+      },
+      {
+        h2: "Where on Highway 318 does the Tibet permit rule start?",
+        html: `<p>National Highway 318 (often called the Sichuan–Tibet Highway) runs from Chengdu all the way to Lhasa. Travelling the <strong>Sichuan section</strong> — Chengdu → Kangding → Xinduqiao → Yajiang → Litang — stays inside Sichuan Province. Once Highway 318 crosses the Jinsha River west of Batang into Mangkam (Markam), you enter the Tibet Autonomous Region, where a Tibet Travel Permit and organized tour are required for foreign visitors.</p>`,
+      },
+      {
+        h2: "Two practical things to re-check before departure",
+        html: `<ul>
+          <li><strong>Outlying side valleys</strong>: While the main G318 corridor (Kangding, Xinduqiao, Tagong) is ordinarily open without special permits, local authorities occasionally restrict access to specific remote valleys or monasteries due to weather, conservation or local notices. Re-check your exact stops a few days before leaving Chengdu.</li>
+          <li><strong>Passport registration</strong>: Keep your original passport with you at all times for highway checkpoints and hotel check-in registration.</li>
+        </ul>`,
+      },
+      {
+        h2: "Check official entry policy first",
+        html: `<p>Visa-free eligibility and 240-hour transit policies depend on nationality, port of entry and travel date. Always confirm your entry rules via China's official government portal (<a href="https://english.www.gov.cn/services/visitchina" target="_blank" rel="noopener noreferrer">english.www.gov.cn/services/visitchina</a>) before booking flights.</p>`,
+      },
+    ],
+    faq: [
+      ["Can foreigners travel independently to Xinduqiao?", "Yes. Xinduqiao is in Sichuan Province (Garze Prefecture), not the Tibet Autonomous Region, so foreign travellers can visit independently with a valid Chinese visa or eligible visa-free entry."],
+      ["Do I need a permit for Tagong Grassland or Mount Gongga viewpoints near Xinduqiao?", "A Tibet Travel Permit is not ordinarily required for Tagong or the main Xinduqiao–Kangding corridor, though local road or scenic-area access can change with weather or seasonal controls."],
+      ["Can foreigners drive all the way from Chengdu to Lhasa on G318 independently?", "No. Crossing from Sichuan into the Tibet Autonomous Region requires a Tibet Travel Permit and organized arrangements, and self-driving anywhere in mainland China requires a Chinese driving licence or temporary driving permit."],
+    ],
+  },
+  {
+    slug: "mount-gongga-viewpoints",
+    enOnly: true,
+    title: "Mount Gongga (Minya Konka) Viewpoints Near Xinduqiao: Distances, Elevations & Cloud Odds",
+    description: "Compare the best Mount Gongga (Minya Konka / Gongga Shan, 7,556 m) viewpoints from Xinduqiao: Gongga Viewpoint (2.4 km), Yuzixi (40 km), Zimei Pass (50 km) and Muya Holy Land, plus honest cloud odds.",
+    h1: "Mount Gongga (Minya Konka) Viewpoints Near Xinduqiao",
+    lede: "<strong>Mount Gongga</strong> — also written as <strong>Minya Konka</strong> or <strong>Gongga Shan</strong> — is Sichuan's highest peak at <strong>7,556 m</strong>. Xinduqiao sits on its western side and is the most convenient base for driving to multiple viewpoints, starting just <strong>2.4 km (10 minutes)</strong> from town.",
+    sections: [
+      {
+        h2: "Verified viewpoints from Xinduqiao (distances & elevations)",
+        html: `<table>
+          <thead><tr><th>Viewpoint</th><th>Drive from Xinduqiao</th><th>Elevation</th><th>Best for &amp; road notes</th></tr></thead>
+          <tbody>
+            <tr><td>Mount Gongga Viewpoint (贡嘎山观景台)</td><td>2.4 km · ~10 min</td><td>3,500 m</td><td>Closest and easiest sunrise/sunset option; paved access</td></tr>
+            <tr><td>Muya Holy Land (木雅圣地)</td><td>30 km · ~45 min</td><td>~4,000 m</td><td>Open highland ridge with stupas and broad eastern panorama</td></tr>
+            <tr><td>Yuzixi (鱼子西)</td><td>40 km · ~1 hr</td><td>4,200 m</td><td>360° ridge facing both Mount Gongga and Yala; unpaved final stretch — avoid after rain/snow</td></tr>
+            <tr><td>Zimei Pass (子梅垭口)</td><td>50 km · ~1 hr</td><td>4,500 m</td><td>Dramatic close-up face of Gongga; high altitude, check local access and road state</td></tr>
+            <tr><td>Lenggacuo Lake (冷嘎措)</td><td>80 km · ~1.5 hr + hike/horse</td><td>4,530 m</td><td>Classic reflection lake; requires steep ascent from trailhead and extra acclimatisation</td></tr>
+          </tbody>
+        </table>`,
+      },
+      {
+        h2: "The honest truth about seeing Mount Gongga (cloud lottery)",
+        html: `<p>Many dramatic golden-peak photos online were shot after days of waiting — <strong>weather, not distance, decides whether you see Mount Gongga</strong>.</p>
+        <ul>
+          <li><strong>Best odds (mid-September – early November, March – May)</strong>: Crisp mornings with thinner cloud decks, especially in the first hour after sunrise.</li>
+          <li><strong>Lowest odds (July – August)</strong>: Monsoon clouds build quickly after late morning and often hide the entire massif all day.</li>
+          <li><strong>Practical rule</strong>: Staying <strong>two nights in Xinduqiao</strong> gives you two sunrise and two sunset windows, roughly doubling your chance of clear alpenglow.</li>
+        </ul>`,
+      },
+      {
+        h2: "Golden hour timing & altitude pacing",
+        html: `<ul>
+          <li><strong>Arrive 30–40 minutes early</strong>: Sunrise shifts between roughly 06:30 (summer) and 07:50 (winter); alpenglow on the 7,556 m summit lasts only 10–20 minutes.</li>
+          <li><strong>Don't rush straight to 4,200–4,500 m on Day 1</strong>: Sleep one night at Xinduqiao (3,300 m) first before heading up to Yuzixi or Zimei Pass, and pack a windproof down layer plus gloves.</li>
+        </ul>`,
+      },
+    ],
+    faq: [
+      ["Are Mount Gongga, Minya Konka and Gongga Shan the same mountain?", "Yes. Minya Konka is the Tibetan-derived English name, while Mount Gongga and Gongga Shan come from the Chinese name (贡嘎山). All refer to the same 7,556 m peak in Sichuan."],
+      ["Can you see Mount Gongga directly from Xinduqiao town?", "Distant snow peaks are visible from open spots and view rooms on clear days, while dedicated viewpoints such as Mount Gongga Viewpoint (2.4 km) and Yuzixi (40 km) give unobstructed panoramas."],
+      ["Which Mount Gongga viewpoint is best if I want to avoid extreme altitude?", "Mount Gongga Viewpoint (3,500 m, 10 minutes from Xinduqiao) is the lowest and easiest option, avoiding the 4,200–4,500 m climbs of Yuzixi or Zimei Pass."],
+    ],
+  },
+  {
+    slug: "tagong-grassland-yala",
+    enOnly: true,
+    title: "Tagong Grassland, Tagong Temple & Yala Snow Mountain Day Trip from Xinduqiao",
+    description: "Plan an easy day trip from Xinduqiao to Tagong Grassland (33 km, 3,700 m), Tagong Temple (34 km), Yala Snow Mountain viewpoints (30 km) and Gunong Village (45 km), with Kham Tibetan etiquette.",
+    h1: "Tagong Grassland & Yala Snow Mountain Day Trip from Xinduqiao",
+    lede: "<strong>Tagong Grassland</strong> (33 km / 45 min), <strong>Tagong Temple</strong> (34 km / 50 min) and viewpoints for <strong>Yala Snow Mountain</strong> (30 km / 45 min; 5,820 m peak) make the single best day loop from Xinduqiao — easily paired with quieter <strong>Gunong Village</strong> (45 km).",
+    sections: [
+      {
+        h2: "Key stops, distances and elevations",
+        html: `<table>
+          <thead><tr><th>Stop</th><th>Distance from Xinduqiao</th><th>Drive time</th><th>Elevation</th></tr></thead>
+          <tbody>
+            <tr><td>Yala Snow Mountain viewpoints</td><td>30 km</td><td>~45 min</td><td>Peak 5,820 m (roadside ~3,600–3,800 m)</td></tr>
+            <tr><td>Tagong Grassland (塔公草原)</td><td>33 km</td><td>~45 min</td><td>3,700 m</td></tr>
+            <tr><td>Tagong Temple (塔公寺)</td><td>34 km</td><td>~50 min</td><td>~3,700 m</td></tr>
+            <tr><td>Gunong Village (姑弄村)</td><td>45 km</td><td>~1 hr</td><td>3,600 m</td></tr>
+          </tbody>
+        </table>`,
+      },
+      {
+        h2: "Suggested pacing from Xinduqiao",
+        html: `<ol>
+          <li><strong>Morning</strong>: Leave Xinduqiao after breakfast, stop along the Ten-Mile Photography Corridor (10 km) or head straight north toward Tagong.</li>
+          <li><strong>Late morning</strong>: Visit Tagong Temple (a historic Sakya monastery) and walk the grassland ridge for views framing the monastery's golden roofs against Yala Snow Mountain.</li>
+          <li><strong>Afternoon</strong>: Continue 15–20 minutes past Tagong to <strong>Gunong Village</strong> (3,600 m) for quieter streams, grazing yaks and open valley views toward Yala before returning to Xinduqiao (3,300 m) to sleep at lower altitude.</li>
+        </ol>`,
+      },
+      {
+        h2: "Respectful etiquette in Kham Tibetan communities & monasteries",
+        html: `<ul>
+          <li><strong>Ask before photographing people</strong>: Always ask permission before taking close-up portraits of local residents or monks, and accept a polite no.</li>
+          <li><strong>Monastery rules</strong>: Walk clockwise around stupas, mani stone piles and Buddhist temple halls; keep voices low, remove hats/sunglasses inside prayer halls, and never film where photography is prohibited.</li>
+          <li><strong>Leave mani stones untouched</strong>: Do not move, stack or take carved prayer stones, and carry out all rubbish.</li>
+        </ul>`,
+      },
+      {
+        h2: "Why stay in Xinduqiao instead of sleeping in Tagong?",
+        html: `<p>Tagong sits roughly <strong>400 m higher</strong> than Xinduqiao (~3,700 m vs. ~3,300 m) and is noticeably windier at night, with fewer heated hotels and dining choices. Sleeping in Xinduqiao keeps altitude strain lower while keeping Tagong under an hour away.</p>`,
+      },
+    ],
+    faq: [
+      ["How far is Tagong Grassland from Xinduqiao?", "About 33 km (roughly 45 minutes by road) north of Xinduqiao town."],
+      ["Can I see Yala Snow Mountain from Tagong?", "Yes. On clear days, the 5,820 m summit of Yala Snow Mountain rises directly behind Tagong Temple and Tagong Grassland, and is also clearly visible from Gunong Village."],
+      ["Is Tagong higher than Xinduqiao?", "Yes — Tagong Grassland is around 3,700 m compared to Xinduqiao's 3,300 m, so bring a windproof layer even in summer."],
+    ],
+  },
+  {
+    slug: "foreigners-travel-tips",
+    enOnly: true,
+    title: "Foreign Visitors Guide to Xinduqiao & Western Sichuan: Passports, Payments & Maps",
+    description: "Practical checklist for international travellers heading to Xinduqiao on G318: foreign passport hotel check-in, Alipay & WeChat Pay, offline maps, connectivity, transport without a Chinese licence and emergency contacts.",
+    h1: "Foreign Visitors Practical Guide to Xinduqiao & Western Sichuan",
+    lede: "Most hesitation about Western Sichuan isn't the scenery — it's logistics. Here is a plain, up-to-date checklist covering <strong>passport registration, cashless apps, offline maps, mobile access and getting around without a Chinese driving licence</strong>.",
+    sections: [
+      {
+        h2: "1. Foreign passport hotel check-in",
+        html: `<p>Foreign travellers staying at hotels in China register with their original passport at reception (hotels file registration with local authorities under standard national rules). Not every small rural guesthouse is set up for international guests, so confirm acceptance before arriving. <strong>Borrman Hotel Xinduqiao</strong> accepts international guests with standard passport check-in; you can message us on WhatsApp or Zalo ahead of arrival to confirm.</p>`,
+      },
+      {
+        h2: "2. Payments: set up apps before leaving home",
+        html: `<ul>
+          <li><strong>Alipay &amp; WeChat Pay</strong>: Nearly every restaurant, shop and driver in Western Sichuan uses QR payments. Link your international Visa/Mastercard to Alipay and WeChat Pay and verify your identity <strong>before you fly</strong>.</li>
+          <li><strong>Backup RMB cash</strong>: Carry a small amount of RMB cash for rural stalls or weak-signal spots; international credit cards are rarely accepted directly outside major cities.</li>
+          <li><strong>Hotel payment</strong>: Booking on <a href="${CTX.trip}" target="_blank" rel="noopener noreferrer" data-umami-event="click-trip">Trip.com</a> lets you pay with international cards in your preferred currency before arrival.</li>
+        </ul>`,
+      },
+      {
+        h2: "3. Connectivity & offline maps (Google Maps is limited in China)",
+        html: `<ul>
+          <li><strong>Blocked services</strong>: Google, WhatsApp, Instagram, YouTube and Reddit are blocked on mainland Chinese Wi-Fi and local SIMs. An international travel eSIM / roaming plan helps keep overseas apps accessible, and WeChat is the most reliable messaging fallback once inside China.</li>
+          <li><strong>Navigation</strong>: Google Maps is useful for pre-trip planning, but download <strong>Amap (Gaode Maps)</strong> or <strong>Apple Maps</strong> for accurate routing in Sichuan.</li>
+          <li><strong>Save the Chinese hotel address offline</strong>: Screenshot this for drivers or locals — <strong>四川省甘孜州康定市新都桥镇摄影天堂小镇4号地11幢</strong>（柏曼酒店 · 30.0643°N, 101.4997°E）.</li>
+        </ul>`,
+      },
+      {
+        h2: "4. Transport without a Chinese driving licence",
+        html: `<p>Foreign home licences and International Driving Permits (IDPs) are <strong>not valid</strong> for driving in mainland China. Unless you obtain a Chinese Provisional Driving Permit in advance, plan on buses via Kangding, shared minivans from Kangding station, or hiring a licensed local driver. See our full <a href="/en/guide/chengdu-to-xinduqiao.html">Chengdu to Xinduqiao transport guide</a>.</p>`,
+      },
+      {
+        h2: "5. Food, comfort & emergency numbers",
+        html: `<ul>
+          <li><strong>Familiar food &amp; local meals</strong>: Town has Tibetan restaurants (yak hotpot, butter tea, noodle soups) plus <strong>Dicos Xinduqiao</strong> (open 08:00–22:00, crispy chicken &amp; burgers) right in town.</li>
+          <li><strong>Emergency numbers in China</strong>: <strong>120</strong> (ambulance) · <strong>110</strong> (police) · <strong>119</strong> (fire). Nearest lower-altitude city with hospitals is <strong>Kangding (~2,560 m, ~2 hr drive)</strong>.</li>
+        </ul>`,
+      },
+    ],
+    faq: [
+      ["Can I use Google Maps and WhatsApp in Xinduqiao?", "Mainland Chinese Wi-Fi and local SIMs block Google and WhatsApp. Use an international roaming eSIM if you need access, keep WeChat as an in-China fallback, and save Amap or Apple Maps plus the Chinese hotel address offline."],
+      ["Can foreign travellers rent a car in Chengdu and drive to Xinduqiao?", "Only with a valid Chinese driving licence or a Chinese Provisional Driving Permit. International Driving Permits (IDPs) are not recognised in mainland China."],
+      ["Can I pay with Visa or Mastercard in Xinduqiao?", "Direct foreign card swiping is uncommon in small plateau towns. Bind your card to Alipay and WeChat Pay before travel, carry a little RMB cash, and book accommodation online via Trip.com."],
+    ],
+  },
 ];
 
 function esc(s) {
@@ -543,15 +722,15 @@ function ldArticle(p, url, isEn) {
     inLanguage: isEn ? "en" : "zh-CN",
     image: OG_IMAGE,
     mainEntityOfPage: url,
-    author: { "@type": "Organization", name: isEn ? "Xinduqiao Travel" : "新都桥旅行", url: isEn ? BASE + "/en/" : BASE + "/" },
-    publisher: { "@type": "Organization", name: isEn ? "Xinduqiao Travel" : "新都桥旅行", url: isEn ? BASE + "/en/" : BASE + "/" },
+    author: { "@type": "Organization", "@id": BASE + "/#organization", name: isEn ? "Xinduqiao Travel" : "新都桥旅行", url: isEn ? BASE + "/en/" : BASE + "/" },
+    publisher: { "@type": "Organization", "@id": BASE + "/#organization", name: isEn ? "Xinduqiao Travel" : "新都桥旅行", url: isEn ? BASE + "/en/" : BASE + "/" },
     about: {
       "@type": "Place",
       name: isEn ? "Xinduqiao" : "新都桥",
       address: isEn ? "Xinduqiao, Kangding, Garze, Sichuan, China" : "四川省甘孜州康定市新都桥镇",
     },
-    datePublished: "2026-11-12",
-    dateModified: "2026-11-27",
+    datePublished: p.enOnly ? "2026-11-30" : "2026-11-12",
+    dateModified: "2026-11-30",
   };
 }
 
@@ -590,6 +769,15 @@ function render(p, all, isEn = false) {
     .map((x) => `<li><a href="${prefix}/${x.slug}.html">${x.h1}</a></li>`)
     .join("\n            ");
 
+  const hreflangTags = p.enOnly
+    ? `<link rel="alternate" hreflang="en" href="${enUrl}" />
+  <link rel="alternate" hreflang="x-default" href="${enUrl}" />`
+    : `<link rel="alternate" hreflang="zh-CN" href="${zhUrl}" />
+  <link rel="alternate" hreflang="en" href="${enUrl}" />
+  <link rel="alternate" hreflang="x-default" href="${zhUrl}" />`;
+
+  const switchHref = isEn ? (p.enOnly ? "/guide/" : `/guide/${p.slug}.html`) : `/en/guide/${p.slug}.html`;
+
   const ctaHtml = isEn
     ? `<aside class="guide__cta">
       <h2>Stay in Xinduqiao</h2>
@@ -620,9 +808,7 @@ function render(p, all, isEn = false) {
   <title>${p.title}</title>
   <meta name="description" content="${p.description}">
   <link rel="canonical" href="${url}" />
-  <link rel="alternate" hreflang="zh-CN" href="${zhUrl}" />
-  <link rel="alternate" hreflang="en" href="${enUrl}" />
-  <link rel="alternate" hreflang="x-default" href="${zhUrl}" />
+  ${hreflangTags}
   <meta property="og:type" content="article" />
   <meta property="og:locale" content="${isEn ? "en_US" : "zh_CN"}" />
   <meta property="og:title" content="${p.h1}" />
@@ -651,7 +837,7 @@ function render(p, all, isEn = false) {
         </span>
       </a>
       <div style="display:flex;align-items:center;gap:0.75rem;">
-        <a class="language-toggle" href="${isEn ? `/guide/${p.slug}.html` : `/en/guide/${p.slug}.html`}" hreflang="${isEn ? "zh-CN" : "en"}" lang="${isEn ? "zh-CN" : "en"}">${isEn ? "中文" : "EN"}</a>
+        <a class="language-toggle" href="${switchHref}" hreflang="${isEn ? "zh-CN" : "en"}" lang="${isEn ? "zh-CN" : "en"}">${isEn ? "中文" : "EN"}</a>
         <a class="guide__book" href="${home}#booking">${isEn ? "Book / Contact" : "预订 / 咨询"}</a>
       </div>
     </div>
@@ -762,7 +948,7 @@ function renderIndex(list, isEn = false) {
   <main class="guide">
     <h1>${isEn ? "Xinduqiao Travel Guides" : "新都桥旅行指南"}</h1>
     <p class="guide__lede">${isEn
-      ? "Five practical guides based on real local distances and elevations: <strong>how to reach Xinduqiao, altitude safety, best months, where to stay and a realistic 3-day itinerary</strong>."
+      ? "Practical English guides based on real local distances and elevations: <strong>routes from Chengdu, Tibet permit rules, altitude safety, Mount Gongga viewpoints, Tagong day trips, best months, foreign visitor tips and where to stay</strong>."
       : "五篇讲清楚一件事：<strong>怎么到新都桥、会不会高反、几月去、住哪里、三天怎么玩</strong>。距离和海拔都按实地数据写，不写“大概”“左右”。"}</p>
     <ul class="guide__more-list">
 ${list.map((p) => `      <li><a href="${prefix}/${p.slug}.html"><strong>${p.h1}</strong></a><br><span>${p.description}</span></li>`).join("\n")}
@@ -797,4 +983,4 @@ for (const p of pagesEn) {
 }
 fs.writeFileSync(path.join(OUT_EN, "index.html"), renderIndex(pagesEn, true), "utf8");
 console.log("en/guide/index.html");
-console.log(`共 ${(pages.length + 1) * 2} 页（中英各 ${pages.length + 1} 页）`);
+console.log(`共 ${pages.length + 1 + pagesEn.length + 1} 页（中文 ${pages.length + 1} 页，英文 ${pagesEn.length + 1} 页）`);

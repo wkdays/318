@@ -155,6 +155,17 @@ for (const [from, to, url] of pages) {
     .replace(/href="about\.html"/g, 'href="/en/about.html"')
     // 英文页的攻略链接指向英文指南 /en/guide/
     .replace(/href="\/guide\//g, 'href="/en/guide/')
+    // 英文首页页脚补上 4 篇海外高频长尾攻略内链，增强 Google 与 AI 抓取发现
+    .replace(
+      '<a href="/en/guide/3-day-itinerary.html">Three-day itinerary</a>',
+      `<a href="/en/guide/3-day-itinerary.html">Three-day itinerary</a>
+          <a href="/en/guide/tibet-permit-western-sichuan.html">Do you need a Tibet permit?</a>
+          <a href="/en/guide/mount-gongga-viewpoints.html">Mount Gongga viewpoints</a>
+          <a href="/en/guide/tagong-grassland-yala.html">Tagong Grassland &amp; Yala day trip</a>
+          <a href="/en/guide/foreigners-travel-tips.html">Foreign visitors practical tips</a>`
+    )
+    // 修正 JSON-LD 中的语言字段（zh-CN → en）
+    .replace(/"inLanguage":\s*"zh-CN"/g, '"inLanguage": "en"')
     // 英文页的携程按钮改为国际版 Trip.com（带英文货币参数）并同步埋点
     .replace(
       /https:\/\/hotels\.ctrip\.com\/hotels\/detail\/\?cityEnName=Kangding(&amp;|&)cityId=4130(&amp;|&)hotelId=112266802/g,

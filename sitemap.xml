@@ -179,8 +179,42 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://318.yongli.wang/guide/3-day-itinerary.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/3-day-itinerary.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/guide/3-day-itinerary.html"/>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <!-- 海外高意图长尾攻略（英文专属） -->
+  <url>
+    <loc>https://318.yongli.wang/en/guide/tibet-permit-western-sichuan.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/tibet-permit-western-sichuan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/en/guide/tibet-permit-western-sichuan.html"/>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://318.yongli.wang/en/guide/mount-gongga-viewpoints.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/mount-gongga-viewpoints.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/en/guide/mount-gongga-viewpoints.html"/>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://318.yongli.wang/en/guide/tagong-grassland-yala.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/tagong-grassland-yala.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/en/guide/tagong-grassland-yala.html"/>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://318.yongli.wang/en/guide/foreigners-travel-tips.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://318.yongli.wang/en/guide/foreigners-travel-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://318.yongli.wang/en/guide/foreigners-travel-tips.html"/>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

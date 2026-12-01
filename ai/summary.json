@@ -1,33 +1,60 @@
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "新都桥旅行",
+  "@id": "https://318.yongli.wang/#website",
+  "name": "新都桥旅行 (Xinduqiao Travel)",
   "url": "https://318.yongli.wang/",
-  "description": "新都桥旅行网：川藏线318国道旅行指南，提供柏曼酒店预订、德克士快餐、景点攻略、交通信息与定制服务。位于四川省甘孜藏族自治州康定市新都桥镇，海拔约3300米。",
-  "language": "zh-CN",
-  "locale": "zh_CN",
-  "topics": ["新都桥旅游", "川藏线", "318国道", "柏曼酒店", "德克士", "高原旅行", "摄影天堂"],
-  "lastUpdated": "2026-05-18",
-  "sections": [
+  "inLanguage": ["zh-CN", "en"],
+  "description": "新都桥与川西318国道实地旅行指南及柏曼酒店（康定新都桥摄影天堂小镇店，36间智能供氧地暖客房、含免费早餐）与德克士新都桥店信息。位于四川省甘孜州康定市新都桥镇（海拔约3300米），距成都约330公里/5-7小时，外宾无需入藏函。",
+  "descriptionEn": "Practical travel guide to Xinduqiao on National Highway 318 (G318) in Western Sichuan (3,300 m, 5–7 hours from Chengdu, no Tibet Travel Permit required) and Borrman Hotel Xinduqiao (36 smart rooms, central floor heating, in-room oxygen equipment, free breakfast, foreign guests accepted).",
+  "topics": [
+    "新都桥旅游", "川西318国道", "柏曼酒店", "德克士新都桥店",
+    "Xinduqiao", "Western Sichuan", "Highway 318", "G318",
+    "Mount Gongga", "Minya Konka", "Tagong Grassland", "Borrman Hotel Xinduqiao"
+  ],
+  "lastUpdated": "2026-11-30",
+  "entities": [
     {
-      "title": "柏曼酒店（康定新都桥摄影天堂小镇店）",
-      "url": "https://318.yongli.wang/#stays",
-      "description": "2023年开业，100间客房，全屋智能、中央地暖、供氧设备，贡嘎雪山景观。"
+      "@id": "https://318.yongli.wang/#hotel",
+      "type": "Hotel",
+      "name": "柏曼酒店（康定新都桥摄影天堂小镇店）",
+      "nameEn": "Borrman Hotel (Kangding Xinduqiao Photography Paradise Town)",
+      "url": "https://318.yongli.wang/en/#stays",
+      "bookingUrlZh": "https://hotels.ctrip.com/hotels/detail/?cityEnName=Kangding&cityId=4130&hotelId=112266802",
+      "bookingUrlEn": "https://www.trip.com/hotels/detail/?hotelId=112266802&locale=en-XX&curr=USD",
+      "opened": 2023,
+      "numberOfRooms": 36,
+      "breakfastIncluded": true,
+      "amenities": ["Smart rooms", "Central floor heating", "In-room oxygen equipment", "Air purification", "Free Wi-Fi", "Free breakfast"],
+      "foreignGuestsAccepted": true,
+      "coordinates": { "latitude": 30.0643, "longitude": 101.4997 }
     },
     {
-      "title": "德克士（新都桥店）",
+      "@id": "https://318.yongli.wang/#dicos",
+      "type": "FastFoodRestaurant",
+      "name": "德克士（新都桥店）",
+      "nameEn": "Dicos (Xinduqiao)",
       "url": "https://318.yongli.wang/#dicos",
-      "description": "西式快餐补给站，脆皮炸鸡、香辣鸡腿堡，营业时间08:00-22:00。"
-    },
-    {
-      "title": "景点推荐",
-      "url": "https://318.yongli.wang/#destinations",
-      "description": "新都桥周边45+景点，涵盖塔公草原、贡嘎雪山观景台、鱼子西星空营地等。"
-    },
-    {
-      "title": "交通攻略",
-      "url": "https://318.yongli.wang/#transport",
-      "description": "成都出发自驾约6-7小时，大巴/飞机多种交通方式。"
+      "hours": "08:00-22:00",
+      "telephone": "+86-187-8360-1295"
     }
+  ],
+  "guidesZh": [
+    "https://318.yongli.wang/guide/chengdu-to-xinduqiao.html",
+    "https://318.yongli.wang/guide/altitude-sickness.html",
+    "https://318.yongli.wang/guide/best-time-to-visit.html",
+    "https://318.yongli.wang/guide/where-to-stay.html",
+    "https://318.yongli.wang/guide/3-day-itinerary.html"
+  ],
+  "guidesEn": [
+    "https://318.yongli.wang/en/guide/chengdu-to-xinduqiao.html",
+    "https://318.yongli.wang/en/guide/altitude-sickness.html",
+    "https://318.yongli.wang/en/guide/best-time-to-visit.html",
+    "https://318.yongli.wang/en/guide/where-to-stay.html",
+    "https://318.yongli.wang/en/guide/3-day-itinerary.html",
+    "https://318.yongli.wang/en/guide/tibet-permit-western-sichuan.html",
+    "https://318.yongli.wang/en/guide/mount-gongga-viewpoints.html",
+    "https://318.yongli.wang/en/guide/tagong-grassland-yala.html",
+    "https://318.yongli.wang/en/guide/foreigners-travel-tips.html"
   ]
 }

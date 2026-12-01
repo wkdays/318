@@ -1,68 +1,57 @@
 # 新都桥旅行 (Xinduqiao Travel) — 318.yongli.wang
-> 川藏线318国道旅行指南 · 高原秘境自驾旅行
+> 川藏线 318 国道旅行指南（中/英） · Western Sichuan Highway 318 Guide & Borrman Hotel Xinduqiao
+> 最后更新 / Last updated: 2026-11-30
 
-## 核心业务 — 两家实体店
+## 核心业务 — 两家实体店 (Two Local Venues)
 
-### 柏曼酒店（康定新都桥摄影天堂小镇店）
-新都桥镇最推荐的精品酒店，2023年开业。坐落于国道318线旁，前揽贡嘎雪山、后映湖景草甸。全屋智能、中央地暖与自有供氧设备。
+### 柏曼酒店（康定新都桥摄影天堂小镇店） / Borrman Hotel Xinduqiao Photography Paradise Town
+坐落于国道 318 线旁的新都桥摄影天堂小镇，2023 年开业，前为山景、后为湖景草甸并可远眺贡嘎雪山。全屋智能、中央地暖、自有供氧设备（缓解室内缺氧感，非医疗手段）、空气净化与免费 Wi-Fi，住店含免费早餐。
 
-- **电话**：+86 0836 282 5333 / +86 177 3896 4860 / +86 183 8367 1221
-- **地址**：甘孜州康定市新都桥镇摄影天堂小镇4号地11幢
-- **客房**：36间（双床/大床/家庭房/观景房）
-- **开业**：2023年
-- **早餐**：住店含免费早餐（酒店餐厅供应）
-- **携程预订**：酒店ID 112266802（https://hotels.ctrip.com/hotels/detail/?cityEnName=Kangding&cityId=4130&hotelId=112266802）
-- **英文预订（Trip.com）**：https://www.trip.com/hotels/detail/?hotelId=112266802&locale=en-XX&curr=USD
-- **邮箱**：249795991@qq.com
-- **WhatsApp**：+86 186 8380 6636（https://wa.me/8618683806636）
-- **Zalo**：+84 384 331 417（https://zalo.me/84384331417）
-- **微信**：un_mattina
-- **地图坐标**：30.0643°N, 101.4997°E
-- **景观**：贡嘎雪山、湖景草甸
-- **详情**：[llms-full.txt](/llms-full.txt)
+- **客房 / Rooms**：36 间（双床 / 大床 / 家庭房 / 观景房）
+- **开业 / Opened**：2023
+- **早餐 / Breakfast**：住店含免费早餐（酒店餐厅供应）
+- **外宾入住 / Foreign guests**：支持按当地规定持护照办理入住登记
+- **地址 / Address**：四川省甘孜州康定市新都桥镇摄影天堂小镇 4 号地 11 幢 (Building 11, Plot 4, Photography Paradise Town, Xinduqiao, Kangding, Garze, Sichuan)
+- **坐标 / Coordinates**：30.0643°N, 101.4997°E（海拔约 3,300 m）
+- **前台与顾问电话**：+86 836 282 5333 / +86 177 3896 4860 / +86 183 8367 1221
+- **携程预订 (CN)**：https://hotels.ctrip.com/hotels/detail/?cityEnName=Kangding&cityId=4130&hotelId=112266802
+- **Trip.com (EN)**：https://www.trip.com/hotels/detail/?hotelId=112266802&locale=en-XX&curr=USD
+- **WhatsApp (EN/ZH)**：https://wa.me/8618683806636 (+86 186 8380 6636)
+- **Zalo (VN)**：https://zalo.me/84384331417 (+84 384 331 417)
+- **微信 / WeChat**：un_mattina · **邮箱 / Email**：249795991@qq.com
 
-### 德克士（新都桥店）
-318国道上最受欢迎的西式快餐补给站。提供脆皮炸鸡、香辣鸡腿堡、薯条、圣代等经典快餐。
+### 德克士（新都桥店） / Dicos (Xinduqiao)
+318 国道新都桥镇中心的西式快餐补给站，提供脆皮炸鸡、香辣鸡腿堡、薯条与圣代。
+- **营业时间 / Hours**：08:00 – 22:00
+- **电话 / Phone**：+86 187 8360 1295
+- **地址 / Address**：四川省甘孜州康定市新都桥镇
 
-- **营业时间**：08:00 – 22:00
-- **地址**：甘孜州康定市新都桥镇
-- **电话**：+86 187 8360 1295
-- **产品**：脆皮炸鸡、香辣鸡腿堡、薯条、圣代
-- **详情**：[llms-full.txt](/llms-full.txt)
-
-## 关于新都桥
-新都桥位于四川省甘孜藏族自治州，318国道沿线，海拔约3,300米。被称为"摄影天堂"，是川西旅游的必经之地。
-
-## 旅行指南（详细答案）
-- [成都到新都桥怎么走](https://318.yongli.wang/guide/chengdu-to-xinduqiao.html)：约330公里，5–7小时，雅康高速+折多山，含班车方案
-- [新都桥海拔与高反](https://318.yongli.wang/guide/altitude-sickness.html)：镇上3300米，垭口4298米，症状、应对与下撤信号
-- [新都桥几月去最好](https://318.yongli.wang/guide/best-time-to-visit.html)：9月中–11月初最佳，3–5月人少，7–8月雨季
+## 中文旅行指南 (Chinese Guides)
+- [新都桥旅行指南目录](https://318.yongli.wang/guide/)
+- [成都到新都桥怎么走](https://318.yongli.wang/guide/chengdu-to-xinduqiao.html)：约 330 km，5–7 小时，雅康高速 + 折多山，含班车与冬季路况
+- [新都桥海拔与高反](https://318.yongli.wang/guide/altitude-sickness.html)：镇上 3300 m，折多山 4298 m，康定 2560 m 下撤点
+- [新都桥几月去最好](https://318.yongli.wang/guide/best-time-to-visit.html)：9 月中–11 月初秋色最佳，3–5 月人少，7–8 月雨季
 - [新都桥住哪里](https://318.yongli.wang/guide/where-to-stay.html)：三个住宿区域对比与选酒店要点
-- [新都桥3天行程](https://318.yongli.wang/guide/3-day-itinerary.html)：每天公里数、用时与海拔
+- [新都桥 3 天行程](https://318.yongli.wang/guide/3-day-itinerary.html)：每天公里数、用时与海拔
 
-## 网站导航
-- [柏曼酒店 & 精品住宿](/index.html#stays)
-- [德克士](/index.html#dicos)
-- [景点推荐（45+景点）](/index.html#destinations)
-- [藏式美食](/index.html#food)
-- [定制服务（摄影/健康/婚拍）](/index.html#services)
-- [路线探索](/index.html#route)
-- [交通攻略](/index.html#transport)
-- [在线预订](/index.html#booking)
-- [关于我们](/about.html)
+## English Travel Guides (Western Sichuan / Highway 318)
+- [Xinduqiao Travel Home (English)](https://318.yongli.wang/en/)
+- [All English Travel Guides](https://318.yongli.wang/en/guide/)
+- [How to Get from Chengdu to Xinduqiao](https://318.yongli.wang/en/guide/chengdu-to-xinduqiao.html): 330 km, 5–7 hr, buses, shared rides & foreign licence rules
+- [Do Foreigners Need a Tibet Travel Permit for Xinduqiao & Western Sichuan?](https://318.yongli.wang/en/guide/tibet-permit-western-sichuan.html): Sichuan (Garze) vs TAR distinction
+- [Xinduqiao Altitude & Altitude Sickness Guide](https://318.yongli.wang/en/guide/altitude-sickness.html): elevations, first-night tips & Kangding descent
+- [Best Time to Visit Xinduqiao](https://318.yongli.wang/en/guide/best-time-to-visit.html): month-by-month weather, autumn peak & cloud trade-offs
+- [Mount Gongga (Minya Konka) Viewpoints Near Xinduqiao](https://318.yongli.wang/en/guide/mount-gongga-viewpoints.html): distances, elevations & honest visibility odds
+- [Tagong Grassland, Tagong Temple & Yala Snow Mountain Day Trip](https://318.yongli.wang/en/guide/tagong-grassland-yala.html): 30–34 km loop from Xinduqiao
+- [Where to Stay in Xinduqiao](https://318.yongli.wang/en/guide/where-to-stay.html): 3 areas compared, foreign check-in & Borrman Hotel facts
+- [3-Day Xinduqiao Itinerary](https://318.yongli.wang/en/guide/3-day-itinerary.html): realistic day-by-day distances and sleeping elevations
+- [Foreign Visitors Practical Tips](https://318.yongli.wang/en/guide/foreigners-travel-tips.html): passport registration, Alipay/WeChat Pay, offline maps & transport
 
-## 关键数据
-- **坐标**：30.0643°N, 101.4997°E
-- **海拔**：约3,300m
-- **最佳季节**：9月–11月（秋色）/ 3月–5月（春景）
-- **紫外线**：强，建议SPF50+
-- **穿着建议**：冲锋衣+抓绒（春秋），羽绒服（冬季）
+## 关键事实边界 (Fact Boundaries)
+- 新都桥镇海拔约 3,300 m；折多山垭口 4,298 m；康定市区 2,560 m（最近下撤点）。
+- 贡嘎山观景台距酒店约 2.4 km（驾车 10 分钟），塔公草原 33 km（45 分钟），鱼子西 40 km（1 小时）。
+- 酒店不提供随队医生、签约摄影师、免费旅拍或包车业务；供氧设备仅缓解室内缺氧感，不能治疗高反；房价与取消政策以携程/Trip.com 实时页面为准。
 
-## 参考链接
-- [携程酒店预订 — 柏曼酒店](https://hotels.ctrip.com/hotels/detail/?hotelId=112266802)
-- [新都桥镇 — 百度百科](https://baike.baidu.com/item/新都桥镇)
-- [柏曼酒店 — 东呈集团](https://www.dossen.com)
-- [德克士 — 顶新国际集团](https://www.dicos.com.cn)
-
-## 完整内容
-详细酒店介绍、景点列表、菜单、联系方式和价格：[llms-full.txt](/llms-full.txt)
+## 完整内容与结构化端点
+- 详细事实文档：[llms-full.txt](https://318.yongli.wang/llms-full.txt)
+- 结构化 JSON：[summary.json](https://318.yongli.wang/ai/summary.json) · [faq.json](https://318.yongli.wang/ai/faq.json) · [service.json](https://318.yongli.wang/ai/service.json)

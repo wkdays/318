@@ -1,20 +1,22 @@
 # AI Crawler Permissions for 318.yongli.wang
-# Updated: 2026-05-18
+# Updated: 2026-11-30
 
-# Allowed crawlers for citation/search (indexing permitted)
+# Allowed crawlers for search, citation and indexing (aligned with robots.txt)
+OAI-SearchBot: /
 ChatGPT-User: /
 PerplexityBot: /
-Claude-Web: /
+Perplexity-User: /
 Claude-SearchBot: /
-Google-CloudVertexBot: /
-cohere-ai: /
-DuckAssistBot: /
-Applebot-Extended: /
-
-# Blocked crawlers for training (no indexing for model training)
-GPTBot: /
+Claude-Web: /
+Googlebot: /
 Google-Extended: /
-CCBot: /
+GPTBot: /
+DuckAssistBot: /
+MistralAI-User: /
+Bytespider: /
+
+# Blocked pure-scraping crawlers
+Disallow: CCBot, AhrefsBot, MJ12bot, DotBot
 
 # LLM content files
 llms.txt: https://318.yongli.wang/llms.txt
@@ -24,3 +26,4 @@ llms-full.txt: https://318.yongli.wang/llms-full.txt
 summary: https://318.yongli.wang/ai/summary.json
 faq: https://318.yongli.wang/ai/faq.json
 service: https://318.yongli.wang/ai/service.json
+sitemap: https://318.yongli.wang/sitemap.xml

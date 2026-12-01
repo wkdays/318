@@ -1,46 +1,44 @@
 {
   "@context": "https://schema.org",
-  "@type": "TravelAgency",
-  "name": "新都桥旅行",
+  "@type": "Organization",
+  "@id": "https://318.yongli.wang/#organization",
+  "name": "新都桥旅行 (Xinduqiao Travel)",
   "url": "https://318.yongli.wang/",
-  "description": "川藏线318国道新都桥站旅行服务，提供酒店预订、行程规划、摄影向导、企业团建与主题婚礼定制。",
-  "availableLanguage": ["zh-CN", "en"],
+  "description": "新都桥实地旅行指南与两家实体门店信息：柏曼酒店（康定新都桥摄影天堂小镇店，36间房、全屋智能、中央地暖、自有供氧设备、含免费早餐）与德克士（新都桥店）。",
+  "availableLanguage": ["zh-CN", "en", "vi"],
   "areaServed": {
-    "@type": "City",
-    "name": "康定市",
-    "containedInPlace": {
-      "@type": "State",
-      "name": "甘孜藏族自治州"
-    }
+    "@type": "Place",
+    "name": "Xinduqiao, Kangding, Garze Tibetan Autonomous Prefecture, Sichuan, China"
   },
-  "serviceType": [
+  "owns": [
     {
-      "@type": "Service",
-      "name": "酒店预订",
-      "url": "https://318.yongli.wang/#booking",
-      "description": "柏曼酒店在线预订，支持携程平台。"
+      "@type": "Hotel",
+      "@id": "https://318.yongli.wang/#hotel",
+      "name": "Borrman Hotel (Kangding Xinduqiao Photography Paradise Town)",
+      "alternateName": "柏曼酒店（康定新都桥摄影天堂小镇店）",
+      "url": "https://318.yongli.wang/en/guide/where-to-stay.html",
+      "numberOfRooms": 36,
+      "sameAs": [
+        "https://www.trip.com/hotels/detail/?hotelId=112266802&locale=en-XX&curr=USD",
+        "https://hotels.ctrip.com/hotels/detail/?cityEnName=Kangding&cityId=4130&hotelId=112266802"
+      ]
     },
     {
-      "@type": "Service",
-      "name": "行程规划",
-      "url": "https://318.yongli.wang/#services",
-      "description": "3日摄影/5日文化深度/7日定制线路。"
-    },
-    {
-      "@type": "Service",
-      "name": "摄影向导",
-      "url": "https://318.yongli.wang/#services",
-      "description": "星空摄影、无人机拍摄、旅拍相册。"
-    },
-    {
-      "@type": "Service",
-      "name": "交通接驳",
-      "url": "https://318.yongli.wang/#transport",
-      "description": "成都/重庆/康定出发接送，含车载供氧与领队。"
+      "@type": "FastFoodRestaurant",
+      "@id": "https://318.yongli.wang/#dicos",
+      "name": "Dicos (Xinduqiao)",
+      "alternateName": "德克士（新都桥店）",
+      "url": "https://318.yongli.wang/#dicos",
+      "openingHours": "Mo-Su 08:00-22:00",
+      "telephone": "+86-187-8360-1295"
     }
   ],
   "contactPoint": [
-    { "@type": "ContactPoint", "telephone": "+86-836-2825333", "contactType": "前台" },
-    { "@type": "ContactPoint", "telephone": "+86-177-3896-4860", "contactType": "酒店顾问" }
+    { "@type": "ContactPoint", "telephone": "+86-836-2825333", "contactType": "front desk", "availableLanguage": ["zh-CN"] },
+    { "@type": "ContactPoint", "telephone": "+86-177-3896-4860", "contactType": "hotel consultant", "availableLanguage": ["zh-CN"] },
+    { "@type": "ContactPoint", "telephone": "+86-183-8367-1221", "contactType": "WeChat / phone", "availableLanguage": ["zh-CN"] },
+    { "@type": "ContactPoint", "telephone": "+86-186-8380-6636", "contactType": "WhatsApp English enquiries", "url": "https://wa.me/8618683806636", "availableLanguage": ["en", "zh-CN"] },
+    { "@type": "ContactPoint", "telephone": "+84-384-331-417", "contactType": "Zalo Vietnamese enquiries", "url": "https://zalo.me/84384331417", "availableLanguage": ["vi"] },
+    { "@type": "ContactPoint", "email": "249795991@qq.com", "contactType": "email enquiries", "availableLanguage": ["en", "zh-CN"] }
   ]
 }

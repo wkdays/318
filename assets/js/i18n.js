@@ -377,6 +377,17 @@
     "约3300米，属于高海拔地区，建议注意高原反应。": "About 3,300 m. Take it easy on your first night and watch for altitude symptoms.",
     "如何预订柏曼酒店？": "How do I book Borrman Hotel Xinduqiao?",
     "可通过携程APP搜索酒店ID 112266802预订，或拨打前台电话+86 0836 282 5333 / +86 177 3896 4860 / +86 183 8367 1221。": "Book online on Trip.com (Hotel ID 112266802), or message us on WhatsApp (+86 186 8380 6636) or Zalo (+84 384 331 417).",
+    "新都桥旅行 | 川西318国道攻略、海拔住宿与柏曼酒店": "Xinduqiao Travel Guide | Western Sichuan Highway 318 (G318), Mount Gongga & Borrman Hotel",
+    "新都桥与川西318国道实地旅行指南：成都到新都桥路线、3300米海拔高反、贡嘎雪山观景点、塔公草原行程，以及柏曼酒店（36间智能供氧地暖客房、含免费早餐）与德克士新都桥店信息。": "Practical English guide to Xinduqiao on National Highway 318 in Western Sichuan (3,300 m, 5–7 hr from Chengdu, no Tibet permit needed): Mount Gongga viewpoints, Tagong Grassland, altitude tips & Borrman Hotel (36 rooms, floor heating, oxygen equipment, free breakfast).",
+    "新都桥与川西318国道实地旅行指南，并呈现新都桥柏曼酒店（36间供氧地暖客房、含免费早餐）与德克士新都桥店信息。": "Practical Western Sichuan Highway 318 travel guide featuring Borrman Hotel Xinduqiao (36 heated, oxygen-equipped rooms with free breakfast) and Dicos Xinduqiao.",
+    "新都桥与川西318国道实地旅行指南：成都到新都桥路线、3300米海拔高反、贡嘎雪山观景点、塔公草原行程与柏曼酒店住宿信息。": "Practical Western Sichuan Highway 318 guide covering Chengdu–Xinduqiao transport, 3,300 m altitude safety, Mount Gongga viewpoints, Tagong Grassland and Borrman Hotel Xinduqiao.",
+    "柏曼酒店坐落于国道318线旁的新都桥摄影天堂小镇，2023年开业，36间智能客房配中央地暖、自有供氧设备与免费早餐，前揽贡嘎雪山、后映湖景草甸。": "Borrman Hotel sits beside National Highway 318 in Xinduqiao Photography Paradise Town. Opened in 2023 with 36 smart rooms, central floor heating, in-room oxygen equipment, free breakfast and distant Mount Gongga views.",
+    "新都桥旅行指南": "Xinduqiao Travel Guide",
+    "318 国道川西秘境与住宿": "Western Sichuan Highway 318 & Hotel Base",
+    "新都桥位于四川甘孜州国道 318 线旁，海拔约 3300 米，距成都约 330 公里（5–7 小时），外宾无需入藏函。本站汇总周边 45+ 景点与海拔路线，并直联镇上柏曼酒店（36 间供氧地暖客房、含免费早餐）与德克士。": "Xinduqiao sits at 3,300 m on China's National Highway 318 (G318) in Western Sichuan — 5–7 hours west of Chengdu, with views toward Mount Gongga and no Tibet Travel Permit required. Explore 45+ verified spots and stay at Borrman Hotel Xinduqiao (36 heated, oxygen-equipped rooms with free breakfast).",
+    "预订柏曼酒店": "Book Borrman Hotel",
+    "查看实用攻略": "Read Travel Guides",
+    "全部旅行指南": "All Travel Guides",
     "SPF50+ 全防护": "SPF50+ · Full protection"
   };
 
